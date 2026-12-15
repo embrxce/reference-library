@@ -1,0 +1,4371 @@
+[
+ {
+  "n": 1,
+  "slug": "consulting-ghost-deck",
+  "file": "decks/001-consulting-ghost-deck.pptx",
+  "preview": "previews/001-consulting-ghost-deck.jpg",
+  "category": "corporate",
+  "style": "Консалтинг в духе McKinsey: белое поле, тёмно-синие разделители",
+  "take": "Вывод в заголовке, дерево гипотез, штриховка для данных, которых ещё нет, план проверки по неделям",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.16,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 4,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "IBM Plex Mono",
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#7A828F",
+   "#3D4350",
+   "#FFFFFF",
+   "#C9CDD3",
+   "#1F3A5F"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-mckinsey-ghost-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 2,
+  "slug": "consulting-precision-grid",
+  "file": "decks/002-consulting-precision-grid.pptx",
+  "preview": "previews/002-consulting-precision-grid.jpg",
+  "category": "corporate",
+  "style": "Строгая сетка, один синий акцент",
+  "take": "Дерево вопросов, водопад, шары Харви, пузырьковая карта, диаграмма Ганта",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 6,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "IBM Plex Mono",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#6B7280",
+   "#D1D5DB",
+   "#9CA3AF",
+   "#0B5FFF",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-consulting-precision-grid/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 3,
+  "slug": "consulting-exhibits-green",
+  "file": "decks/003-consulting-exhibits-green.pptx",
+  "preview": "previews/003-consulting-exhibits-green.jpg",
+  "category": "corporate",
+  "style": "Консалтинг в духе BCG: белое поле, зелёный акцент",
+  "take": "Главная цифра на пол-экрана, водопад, дерево управления, таблицы-сравнения",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.16,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 6,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "IBM Plex Mono",
+   "IBM Plex Sans SemiBold",
+   "IBM Plex Sans",
+   "IBM Plex Sans Light"
+  ],
+  "palette": [
+   "#5B636E",
+   "#1A1A1A",
+   "#D6DAD8",
+   "#177B57",
+   "#9CA3AC",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-bcg-exhibit-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 4,
+  "slug": "results-report-red",
+  "file": "decks/004-results-report-red.pptx",
+  "preview": "previews/004-results-report-red.jpg",
+  "category": "corporate",
+  "style": "Отчёт о результатах в духе Bain: белое, чёрное, красный акцент",
+  "take": "План и факт, точечная диаграмма, кольцо, тёмные разделители с лестницей прогресса",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Pretendard Black",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#111827",
+   "#6B7280",
+   "#9CA3AF",
+   "#D1D5DB",
+   "#CC0000",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-bain-results-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 5,
+  "slug": "ipo-prospectus-navy-gold",
+  "file": "decks/005-ipo-prospectus-navy-gold.pptx",
+  "preview": "previews/005-ipo-prospectus-navy-gold.jpg",
+  "category": "corporate",
+  "style": "Инвестбанк: тёмно-синий и золото",
+  "take": "Плотные финансовые таблицы и графики на тёмном фоне, огромные номера глав",
+  "lang": "ko",
+  "slides": 22,
+  "ratio": "16:9",
+  "size_mb": 0.17,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 7,
+  "tables": 8,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "IBM Plex Mono",
+   "Source Serif 4 SemiBold"
+  ],
+  "palette": [
+   "#9AA6BC",
+   "#E8E5DE",
+   "#C8A24B",
+   "#1F3A5F",
+   "#3A5A85",
+   "#0A1A33"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-goldman-ir-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 6,
+  "slug": "ir-earnings-restrained",
+  "file": "decks/006-ir-earnings-restrained.pptx",
+  "preview": "previews/006-ir-earnings-restrained.jpg",
+  "category": "corporate",
+  "style": "Квартальная отчётность крупной корпорации, сдержанно",
+  "take": "17 родных графиков, финансовые таблицы, блоки по сегментам",
+  "lang": "ko",
+  "slides": 18,
+  "ratio": "16:9",
+  "size_mb": 0.22,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 17,
+  "tables": 8,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#A5B3C6",
+   "#010821",
+   "#0028A8",
+   "#BBD2E8",
+   "#FFFFFF",
+   "#DDE8F3"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-samsung-ir-restrained/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 7,
+  "slug": "investor-day-cinematic",
+  "file": "decks/007-investor-day-cinematic.pptx",
+  "preview": "previews/007-investor-day-cinematic.jpg",
+  "category": "corporate",
+  "style": "День инвестора: ночной синий и бирюзовое свечение",
+  "take": "Шевроны на титулах, светящиеся схемы, кольца на подиумах, дорожная карта",
+  "lang": "ko",
+  "slides": 19,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 7,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#101838",
+   "#00B0F0",
+   "#66FFFF",
+   "#14274A",
+   "#2E3F6A"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-hyundai-cinematic-investor-day/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 8,
+  "slug": "strategy-navy",
+  "file": "decks/008-strategy-navy.pptx",
+  "preview": "previews/008-strategy-navy.jpg",
+  "category": "corporate",
+  "style": "Стратегия холдинга: тёмно-синий, тонкие дуги",
+  "take": "Портфель, перераспределение капитала, диаграмма Ганта, слайд-цитата",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.34,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 6,
+  "tables": 3,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "PT Serif Bold",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#14213D",
+   "#5B6472",
+   "#A8B4C6",
+   "#2563EB",
+   "#E3E8F0",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-strategy-navy-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 9,
+  "slug": "fintech-quarter",
+  "file": "decks/009-fintech-quarter.pptx",
+  "preview": "previews/009-fintech-quarter.jpg",
+  "category": "corporate",
+  "style": "Финтех: белое и индиго",
+  "take": "Метрики квартала, таблица со спарклайнами, воронка, маршруты платежей",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.17,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 6,
+  "tables": 5,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Geist Mono",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#5C6B7E",
+   "#0A2540",
+   "#FFFFFF",
+   "#5A55E0",
+   "#E3E8EE",
+   "#C2CBD6"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-precision-fintech-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 10,
+  "slug": "isometric-platform",
+  "file": "decks/010-isometric-platform.pptx",
+  "preview": "previews/010-isometric-platform.jpg",
+  "category": "corporate",
+  "style": "Изометрия: бело-серый и синий",
+  "take": "Слои платформы, склады и стек в изометрии родными фигурами: удобно для ИТ-архитектуры",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.18,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 4,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard SemiBold",
+   "Pretendard",
+   "Geist Mono Medium",
+   "Geist Mono SemiBold"
+  ],
+  "palette": [
+   "#A9B4C4",
+   "#1B2330",
+   "#5C6679",
+   "#97A1B2",
+   "#8C97A8",
+   "#3B6FE0"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-isometric-platform-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 11,
+  "slug": "impact-report-blocks",
+  "file": "decks/011-impact-report-blocks.pptx",
+  "preview": "previews/011-impact-report-blocks.jpg",
+  "category": "corporate",
+  "style": "Годовой отчёт: крупные плашки, бирюза и горчица",
+  "take": "Бенто из цифр, сетка из квадратов, шевроны, прогресс по регионам",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.16,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 7,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Archivo Bold",
+   "Archivo ExtraBold",
+   "Pretendard SemiBold"
+  ],
+  "palette": [
+   "#2A2D34",
+   "#FFFFFF",
+   "#6B6F76",
+   "#B9BBBF",
+   "#E2E2E3",
+   "#1F8A82"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-bold-block-infographic-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 12,
+  "slug": "data-monitor",
+  "file": "decks/012-data-monitor.pptx",
+  "preview": "previews/012-data-monitor.jpg",
+  "category": "corporate",
+  "style": "Отраслевой обзор, 20 графиков",
+  "take": "Тепловая карта, график рангов, комбинированные диаграммы, плитка на обложке",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.28,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 20,
+  "tables": 7,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Geist Mono Medium",
+   "Geist Mono"
+  ],
+  "palette": [
+   "#1E2229",
+   "#6E7480",
+   "#2563EB",
+   "#E2E5EA",
+   "#FFFFFF",
+   "#A1A5AC"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-data-infographic-heavy/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 13,
+  "slug": "startup-pitch",
+  "file": "decks/013-startup-pitch.pptx",
+  "preview": "previews/013-startup-pitch.jpg",
+  "category": "corporate",
+  "style": "Питч: индиго, розовый, чёрный",
+  "take": "Проблема в одной цифре, экран продукта, юнит-экономика, команда, раунд",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.16,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Poppins SemiBold",
+   "Pretendard SemiBold",
+   "Poppins ExtraBold"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#15161B",
+   "#5B5BFF",
+   "#E5E7F0",
+   "#5D5E66",
+   "#9A9BA3"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-startup-pitch-colorful/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 14,
+  "slug": "asset-manager-pitch",
+  "file": "decks/014-asset-manager-pitch.pptx",
+  "preview": "previews/014-asset-manager-pitch.jpg",
+  "category": "corporate",
+  "style": "Управляющая компания: тёмно-зелёный, засечки",
+  "take": "Воронка отбора, доходность против бенчмарка, карточки показателей, план перехода клиента",
+  "lang": "en",
+  "slides": 18,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 5,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Cambria",
+   "Calibri"
+  ],
+  "palette": [
+   "#1F4E3D",
+   "#1B1F1D",
+   "#FFFFFF",
+   "#F4F8F5",
+   "#5B6770",
+   "#E8F4EC"
+  ],
+  "source": {
+   "author": "docMentis",
+   "url": "https://github.com/docMentis/docmentis-udoc/blob/6fb6af73ff7308c41a03a10c7fedeb4cdb6fa0c0/examples/shockwave/seed/larchmere/files/global-equity-pitch-book-template.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 15,
+  "slug": "steerco-rail",
+  "file": "decks/015-steerco-rail.pptx",
+  "preview": "previews/015-steerco-rail.jpg",
+  "category": "corporate",
+  "style": "Управляющий комитет проекта: изумруд и оранжевый",
+  "take": "Матрица рисков, водопад перерасхода, светофоры по потокам работ, варианты решения",
+  "lang": "en",
+  "slides": 17,
+  "ratio": "16:9",
+  "size_mb": 0.08,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Verdana"
+  ],
+  "palette": [
+   "#262626",
+   "#00594F",
+   "#5F6B7A",
+   "#C9CFD6",
+   "#FFFFFF",
+   "#C62828"
+  ],
+  "source": {
+   "author": "ali-lari1",
+   "url": "https://github.com/ali-lari1/consulting-deck-studio/blob/cca7db7d3c8c35e567a08a249b82bc082ef3c19e/examples/template-demo/deck.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 16,
+  "slug": "cost-review-health",
+  "file": "decks/016-cost-review-health.pptx",
+  "preview": "previews/016-cost-review-health.jpg",
+  "category": "corporate",
+  "style": "Диагностика затрат: строгий синий",
+  "take": "Дерево факторов, мекко-диаграмма, Гант по инициативам, S-кривая риска",
+  "lang": "en",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.09,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#5F6B7A",
+   "#0B2545",
+   "#A3ADB8",
+   "#FFFFFF",
+   "#C9CFD6"
+  ],
+  "source": {
+   "author": "ali-lari1",
+   "url": "https://github.com/ali-lari1/consulting-deck-studio/blob/cca7db7d3c8c35e567a08a249b82bc082ef3c19e/examples/meridian-cost-review/deck.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 17,
+  "slug": "brand-workshop",
+  "file": "decks/017-brand-workshop.pptx",
+  "preview": "previews/017-brand-workshop.jpg",
+  "category": "corporate",
+  "style": "Рабочая сессия: зелёные волны",
+  "take": "Повестка, портрет клиента, два варианта бок о бок, голосование по критериям",
+  "lang": "en",
+  "slides": 14,
+  "ratio": "16:9",
+  "size_mb": 0.18,
+  "animated_slides": 0,
+  "transition_slides": 14,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Cambria"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#1F4D3A",
+   "#1E2A24",
+   "#5E6B64",
+   "#7FB069"
+  ],
+  "source": {
+   "author": "bmc-marshall",
+   "url": "https://github.com/bmc-marshall/slidewell/blob/e3f65668270700ea518522e7b47c733b1a659b34/slidewell/examples/brand-workshop.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 18,
+  "slug": "market-entry",
+  "file": "decks/018-market-entry.pptx",
+  "preview": "previews/018-market-entry.jpg",
+  "category": "corporate",
+  "style": "Решение для совета директоров: кофейный и золото",
+  "take": "Рекомендация первой, водопад прибыли, матрица вариантов с оценками, риски",
+  "lang": "en",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 0.08,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#3B2A20",
+   "#FFFFFF",
+   "#7D746E",
+   "#8A5A3B",
+   "#C99A3E"
+  ],
+  "source": {
+   "author": "bmc-marshall",
+   "url": "https://github.com/bmc-marshall/slidewell/blob/e3f65668270700ea518522e7b47c733b1a659b34/slidewell/examples/market-entry-recommendation.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 19,
+  "slug": "consulting-showcase",
+  "file": "decks/019-consulting-showcase.pptx",
+  "preview": "previews/019-consulting-showcase.jpg",
+  "category": "corporate",
+  "style": "20 видов консалтинговых слайдов в разных палитрах",
+  "take": "PESTLE, сценарии, тепловая матрица, план в три фазы, дашборд показателей",
+  "lang": "en",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.19,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 10,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#000000",
+   "#1D3557",
+   "#6B7280",
+   "#8899AA"
+  ],
+  "source": {
+   "author": "bmc-marshall",
+   "url": "https://github.com/bmc-marshall/slidewell/blob/e3f65668270700ea518522e7b47c733b1a659b34/docs/showcase/showcase.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 20,
+  "slug": "ai-value-brief",
+  "file": "decks/020-ai-value-brief.pptx",
+  "preview": "previews/020-ai-value-brief.jpg",
+  "category": "corporate",
+  "style": "Короткая записка на 6 слайдов",
+  "take": "Один график на слайд, вывод в заголовке, крупная цифра справа",
+  "lang": "en",
+  "slides": 6,
+  "ratio": "16:9",
+  "size_mb": 0.03,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Calibri Light",
+   "Calibri"
+  ],
+  "palette": [
+   "#15202B",
+   "#65717E",
+   "#23A6C7",
+   "#D8E0E7",
+   "#0B2C5F",
+   "#F06455"
+  ],
+  "source": {
+   "author": "zairuilab",
+   "url": "https://github.com/zairuilab/consulting-deck/blob/d25dd54913bc631b650f813b2f174d7eb111ceec/examples/ai-value-realization/ai-value-realization-demo.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 21,
+  "slug": "logistics-board",
+  "file": "decks/021-logistics-board.pptx",
+  "preview": "previews/021-logistics-board.jpg",
+  "category": "corporate",
+  "style": "Совет директоров: зелёный и фуксия, с анимацией",
+  "take": "Операционная модель таблицей, фазы, сравнение вариантов, ясный запрос решения",
+  "lang": "en",
+  "slides": 13,
+  "ratio": "16:9",
+  "size_mb": 0.21,
+  "animated_slides": 8,
+  "transition_slides": 13,
+  "transitions": [
+   "wipe",
+   "fade",
+   "split"
+  ],
+  "effects": [
+   "blinds_in",
+   "wipe_in",
+   "shape_in",
+   "grow_shrink"
+  ],
+  "charts": 1,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI",
+   "Franklin Gothic Medium",
+   "Consolas"
+  ],
+  "palette": [
+   "#101E14",
+   "#DAE7DE",
+   "#616A64",
+   "#FFFFFF",
+   "#CA128B",
+   "#1A9E47"
+  ],
+  "source": {
+   "author": "ZaidMs96",
+   "url": "https://github.com/ZaidMs96/premium-animated-presentation/blob/de3aa683b7b81c9b55cfe65a28862d54711bad08/examples/output/logistics_board_final.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 22,
+  "slug": "quarterly-review-animated",
+  "file": "decks/022-quarterly-review-animated.pptx",
+  "preview": "previews/022-quarterly-review-animated.jpg",
+  "category": "corporate",
+  "style": "Квартальный отчёт: синий и оранжевый, с анимацией",
+  "take": "Выводы, графики, причины, меры: блоки появляются по очереди",
+  "lang": "zh",
+  "slides": 11,
+  "ratio": "16:9",
+  "size_mb": 0.27,
+  "animated_slides": 10,
+  "transition_slides": 11,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "basic_zoom",
+   "pulse"
+  ],
+  "charts": 3,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "微软雅黑"
+  ],
+  "palette": [
+   "#64748B",
+   "#1F3A5F",
+   "#1E293B",
+   "#D7DEE8",
+   "#E8590C",
+   "#F6F8FB"
+  ],
+  "source": {
+   "author": "LemonZZH",
+   "url": "https://github.com/LemonZZH/Office-Agent/blob/e5fdb438bb57b37b5ac41a7e5766c55dbae96af6/examples/quarterly-report/Q3%E7%BB%8F%E8%90%A5%E6%B1%87%E6%8A%A5-%E6%99%BA%E8%83%BD%E5%96%82%E9%A3%9F%E5%99%A8%E4%B8%9A%E5%8A%A1.pptx",
+   "license": "MIT",
+   "note": "узлы анимации пронумерованы, слайды прежние"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 23,
+  "slug": "ai-qa-decision",
+  "file": "decks/023-ai-qa-decision.pptx",
+  "preview": "previews/023-ai-qa-decision.jpg",
+  "category": "corporate",
+  "style": "Запрос решения у руководства: 6 слайдов с анимацией",
+  "take": "Карточки результата, экономика, сравнение вариантов, что утвердить и когда",
+  "lang": "zh",
+  "slides": 6,
+  "ratio": "16:9",
+  "size_mb": 1.19,
+  "animated_slides": 6,
+  "transition_slides": 6,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "float_in"
+  ],
+  "charts": 2,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#1D4ED8",
+   "#0F172A",
+   "#F8FAFC",
+   "#D8E2EE",
+   "#94A3B8",
+   "#475569"
+  ],
+  "source": {
+   "author": "Polaris-muyang",
+   "url": "https://github.com/Polaris-muyang/pptx-native-skill/blob/068e3b7ea58d22781366935eb917e95696472eb4/examples/showcases/q4_ai_qa_expansion.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 24,
+  "slug": "software-product-pitch",
+  "file": "decks/024-software-product-pitch.pptx",
+  "preview": "previews/024-software-product-pitch.jpg",
+  "category": "corporate",
+  "style": "Презентация программного продукта: бело-зелёный",
+  "take": "Скриншоты в рамках, сравнение редакций, модели поставки, логотипы клиентов",
+  "lang": "zh",
+  "slides": 11,
+  "ratio": "16:9",
+  "size_mb": 3.5,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Microsoft YaHei"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#0F2E22",
+   "#5B7068",
+   "#31A66F",
+   "#24453A",
+   "#0F3D2E"
+  ],
+  "source": {
+   "author": "flyfish-dev",
+   "url": "https://github.com/flyfish-dev/file-viewer/blob/76f862c2e096329629da365fe7bc9b0ac6eb6c6c/apps/viewer-demo/public/example/file-viewer-product-intro.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 25,
+  "slug": "energy-annual-report",
+  "file": "decks/025-energy-annual-report.pptx",
+  "preview": "previews/025-energy-annual-report.jpg",
+  "category": "corporate",
+  "style": "Энергетика: синий, фотографии",
+  "take": "Вкладки-навигация сбоку, «было и стало», графики, этапы года",
+  "lang": "zh",
+  "slides": 16,
+  "ratio": "16:9",
+  "size_mb": 0.23,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "微软雅黑"
+  ],
+  "palette": [
+   "#0B5CAD",
+   "#FFFFFF",
+   "#5B6B7F",
+   "#1A1A1A",
+   "#E1E1E1",
+   "#F6F9FC"
+  ],
+  "source": {
+   "author": "crawfordxx",
+   "url": "https://github.com/crawfordxx/xiaoma-ppt/blob/d2bf4f702d7b0d3b32ecbf39b6f322247aa668fe/examples/energy/out/deck.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 26,
+  "slug": "ai-platform-architecture",
+  "file": "decks/026-ai-platform-architecture.pptx",
+  "preview": "previews/026-ai-platform-architecture.jpg",
+  "category": "corporate",
+  "style": "ИТ-архитектура: белый и синий",
+  "take": "Слои платформы, общая шина, этапы внедрения, расчёт эффекта",
+  "lang": "zh",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.09,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "微软雅黑"
+  ],
+  "palette": [
+   "#1E63E9",
+   "#BCD0F8",
+   "#FFFFFF",
+   "#3D434B",
+   "#E3E6EA",
+   "#7A828C"
+  ],
+  "source": {
+   "author": "tonymingyang-prog",
+   "url": "https://github.com/tonymingyang-prog/definition-logic/blob/54d267533965b43ef8ba3efe1a33a8feeeec3ae5/examples/ai-platform/%E4%BC%81%E4%B8%9AAI%E4%B8%AD%E5%8F%B0-2026.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 27,
+  "slug": "client-proposal-jp",
+  "file": "decks/027-client-proposal-jp.pptx",
+  "preview": "previews/027-client-proposal-jp.jpg",
+  "category": "corporate",
+  "style": "Предложение заказчику: тёмно-синий и оранжевый",
+  "take": "Причины, варианты, эффект, шаги; в таблице выделен рекомендуемый столбец",
+  "lang": "ja",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 0.06,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 1,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Meiryo"
+  ],
+  "palette": [
+   "#C9CFD6",
+   "#222222",
+   "#1B2A49",
+   "#FFFFFF",
+   "#EEF1F5",
+   "#D9822B"
+  ],
+  "source": {
+   "author": "haihan19955",
+   "url": "https://github.com/haihan19955/jp-business-slides/blob/b7d977bb97068e0ccbf6a757489946d42defcfd5/examples/sample_fixed.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 28,
+  "slug": "annual-operations-amber",
+  "file": "decks/028-annual-operations-amber.pptx",
+  "preview": "previews/028-annual-operations-amber.jpg",
+  "category": "corporate",
+  "style": "Операционный отчёт: тёплый белый, янтарь и шалфей",
+  "take": "Водопад затрат, кольцо, ход работ полосами, сравнение сценариев",
+  "lang": "en",
+  "slides": 8,
+  "ratio": "16:9",
+  "size_mb": 0.04,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 3,
+  "tables": 3,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Tahoma",
+   "Georgia"
+  ],
+  "palette": [
+   "#181716",
+   "#6B625D",
+   "#CCC5BE",
+   "#FBF9EE",
+   "#728578",
+   "#DFE6D7"
+  ],
+  "source": {
+   "author": "hustcer",
+   "url": "https://github.com/hustcer/pptx-nova/blob/82502eabd724168492e7996cc0f3e1cde3efcb01/pptx-nova/assets/examples/deckkits/amber-ledger/deck.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 29,
+  "slug": "board-update-q4",
+  "file": "decks/029-board-update-q4.pptx",
+  "preview": "previews/029-board-update-q4.jpg",
+  "category": "corporate",
+  "style": "Совет директоров: изумруд и фото",
+  "take": "Слайд = вывод + график + блок «Что это значит»; инвестиционный запрос",
+  "lang": "en",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 1.12,
+  "animated_slides": 0,
+  "transition_slides": 19,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 3,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial"
+  ],
+  "palette": [
+   "#0E1A2B",
+   "#55617A",
+   "#0A6E66",
+   "#D5DCE8",
+   "#FFFFFF",
+   "#F2F5FA"
+  ],
+  "source": {
+   "author": "sebyx07",
+   "url": "https://github.com/sebyx07/power-point-factory/blob/17c339e3543335058f15e54e34ce7d88c358073c/out/halden/q4-business-review/2026-11-03/board-update/board-update.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 30,
+  "slug": "seed-pitch",
+  "file": "decks/030-seed-pitch.pptx",
+  "preview": "previews/030-seed-pitch.jpg",
+  "category": "corporate",
+  "style": "Питч на 7 слайдов: тёмно-синий, бирюза, оранжевый",
+  "take": "Проблема, решение в три шага, рынок кругами, рост, команда, раунд",
+  "lang": "en",
+  "slides": 7,
+  "ratio": "16:9",
+  "size_mb": 0.06,
+  "animated_slides": 0,
+  "transition_slides": 7,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 2,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Bricolage Grotesque"
+  ],
+  "palette": [
+   "#14B8A6",
+   "#FFFFFF",
+   "#0B1F3A",
+   "#475569",
+   "#334155",
+   "#CBD5E1"
+  ],
+  "source": {
+   "author": "KitionAI",
+   "url": "https://github.com/KitionAI/kition/blob/d5808c669f894045a09d093b8d4356608e95e25a/public/onboarding/project/Seed%20pitch.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 31,
+  "slug": "series-b-editorial",
+  "file": "decks/031-series-b-editorial.pptx",
+  "preview": "previews/031-series-b-editorial.jpg",
+  "category": "corporate",
+  "style": "Инвесторам: чёрный, красный, кремовый; IBM Plex",
+  "take": "Крупные цифры, засечки в титулах, тёмный слайд со схемой",
+  "lang": "en",
+  "slides": 6,
+  "ratio": "16:9",
+  "size_mb": 0.56,
+  "animated_slides": 6,
+  "transition_slides": 6,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "float_in",
+   "wipe_in"
+  ],
+  "charts": 1,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "IBM Plex Sans",
+   "IBM Plex Serif",
+   "IBM Plex Mono"
+  ],
+  "palette": [
+   "#E5E1D8",
+   "#111214",
+   "#C83622",
+   "#FAF9F6",
+   "#6E6E73",
+   "#A1A1AA"
+  ],
+  "source": {
+   "author": "adityapatel5912",
+   "url": "https://github.com/adityapatel5912/Forma/blob/22c6b9f337f336d1a068ce81fe8b4252c7dc2ded5b848353e946511934c3e480/benchmarks/2nd%20Official/Forma/v1.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 32,
+  "slug": "vitomek-ru",
+  "file": "decks/032-vitomek-ru.pptx",
+  "preview": "previews/032-vitomek-ru.jpg",
+  "category": "corporate",
+  "style": "Корпоративный шаблон на русском: зелёный, фото",
+  "take": "Было и стало, состав, схема применения, таблица сравнения",
+  "lang": "ru",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 1.82,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "TT Norms Pro"
+  ],
+  "palette": [],
+  "source": {
+   "author": "sergeykruglovit-a11y",
+   "url": "https://github.com/sergeykruglovit-a11y/vitomek-slides/blob/70319ea2645482a1db90f01e94e001095bccf67e/template/vitomek-template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 33,
+  "slug": "coffee-quarterly-morph",
+  "file": "decks/033-coffee-quarterly-morph.pptx",
+  "preview": "previews/033-coffee-quarterly-morph.jpg",
+  "category": "corporate",
+  "style": "Квартальный отчёт: тёмно-синий, morph и анимация",
+  "take": "Карточки KPI, процесс, цикл, сравнение двух моделей",
+  "lang": "en",
+  "slides": 11,
+  "ratio": "16:9",
+  "size_mb": 1.79,
+  "animated_slides": 10,
+  "transition_slides": 10,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "float_in",
+   "appear",
+   "disappear",
+   "wipe_in",
+   "grow_shrink",
+   "transparency",
+   "fade_in",
+   "path_custom"
+  ],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI Semibold",
+   "Segoe UI"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#38BDF8",
+   "#FFFFFF",
+   "#1E293B",
+   "#F8FAFC",
+   "#0F172A"
+  ],
+  "source": {
+   "author": "togcoder",
+   "url": "https://github.com/togcoder/skill-for-pptx/blob/81c4e4438f017e98c4f32a02be747d6a9a39f108/experiments/T063-20261104-opencode-forge-debt/artifacts/after/coffee_report_photos.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 34,
+  "slug": "aws-designing-for-failure",
+  "file": "decks/034-aws-designing-for-failure.pptx",
+  "preview": "previews/034-aws-designing-for-failure.jpg",
+  "category": "companies",
+  "style": "AWS re:Invent: градиент и тёмный фон",
+  "take": "Большой доклад: схемы строятся по шагам, цвет фона меняет главу",
+  "lang": "en",
+  "slides": 54,
+  "ratio": "16:9",
+  "size_mb": 13.95,
+  "animated_slides": 35,
+  "transition_slides": 52,
+  "transitions": [
+   "fade",
+   "morph",
+   "split",
+   "push"
+  ],
+  "effects": [
+   "appear",
+   "path_custom",
+   "fade_in",
+   "disappear",
+   "zoom_in",
+   "wipe_in",
+   "split_in",
+   "dissolve_in",
+   "grow_shrink",
+   "pulse",
+   "path_up",
+   "spin"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Amazon Ember",
+   "Arial",
+   "Amazon Ember Cd",
+   "Amazon Ember Light"
+  ],
+  "palette": [
+   "#4861AD",
+   "#000000",
+   "#FFFFFF",
+   "#F0F0F0",
+   "#FFCE3F",
+   "#FD7272"
+  ],
+  "source": {
+   "author": "adrianco",
+   "url": "https://github.com/adrianco/slides/blob/a6aa82e24b4630c5928d71c579877af8847d3ae6/ARC335-R%20Designing%20for%20Failure%20-%20PR.pptx",
+   "license": "CC-BY-4.0",
+   "note": "лицензия указана в README репозитория"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 35,
+  "slug": "aws-serverless-first",
+  "file": "decks/035-aws-serverless-first.pptx",
+  "preview": "previews/035-aws-serverless-first.jpg",
+  "category": "companies",
+  "style": "AWS: оранжевый, линейные иллюстрации",
+  "take": "История в сценках: персонажи и объекты двигаются по путям",
+  "lang": "en",
+  "slides": 90,
+  "ratio": "16:9",
+  "size_mb": 9.52,
+  "animated_slides": 79,
+  "transition_slides": 88,
+  "transitions": [
+   "fade",
+   "morph",
+   "wipe",
+   "cover",
+   "push"
+  ],
+  "effects": [
+   "fade_in",
+   "path_custom",
+   "wipe_in",
+   "appear",
+   "fly_in",
+   "grow_shrink",
+   "fade_out",
+   "split_in",
+   "path_right",
+   "fill_color",
+   "wipe_out",
+   "disappear"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 2,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Amazon Ember Regular",
+   "Amazon Ember",
+   "Courier New"
+  ],
+  "palette": [
+   "#002D43",
+   "#FFFFFF",
+   "#FF9900",
+   "#000000",
+   "#EB5F07",
+   "#F7A028"
+  ],
+  "source": {
+   "author": "adrianco",
+   "url": "https://github.com/adrianco/slides/blob/a6aa82e24b4630c5928d71c579877af8847d3ae6/ServerlessFirstPR_v05d.pptx",
+   "license": "CC-BY-4.0",
+   "note": "лицензия указана в README репозитория"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 36,
+  "slug": "aws-digital-transformation",
+  "file": "decks/036-aws-digital-transformation.pptx",
+  "preview": "previews/036-aws-digital-transformation.jpg",
+  "category": "companies",
+  "style": "AWS: свой цвет у каждой темы",
+  "take": "Цепочка-стрелка с иконками, цитаты на сплошном фоне, сеть узлов",
+  "lang": "en",
+  "slides": 33,
+  "ratio": "16:9",
+  "size_mb": 5.36,
+  "animated_slides": 23,
+  "transition_slides": 32,
+  "transitions": [
+   "morph",
+   "fade",
+   "cover",
+   "wipe",
+   "reveal"
+  ],
+  "effects": [
+   "fade_in",
+   "path_custom",
+   "zoom_in",
+   "wipe_in",
+   "fly_in",
+   "fade_out",
+   "spin",
+   "fill_color",
+   "appear",
+   "disappear",
+   "grow_shrink",
+   "split_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Century Gothic",
+   "Segoe UI Semilight"
+  ],
+  "palette": [
+   "#474746",
+   "#FCB64C",
+   "#FFFFFF",
+   "#6D6E6D",
+   "#F7A028",
+   "#6B6C6B"
+  ],
+  "source": {
+   "author": "adrianco",
+   "url": "https://github.com/adrianco/slides/blob/a6aa82e24b4630c5928d71c579877af8847d3ae6/Digital%20Transformation%20Video.pptx",
+   "license": "CC-BY-4.0",
+   "note": "лицензия указана в README репозитория"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 37,
+  "slug": "microsoft-sql-server-2019",
+  "file": "decks/037-microsoft-sql-server-2019.pptx",
+  "preview": "previews/037-microsoft-sql-server-2019.jpg",
+  "category": "companies",
+  "style": "Microsoft: большой технический доклад",
+  "take": "Архитектура, отказоустойчивость, миграция; анимация на 41 слайде из 84",
+  "lang": "en",
+  "slides": 84,
+  "ratio": "16:9",
+  "size_mb": 15.53,
+  "animated_slides": 41,
+  "transition_slides": 60,
+  "transitions": [
+   "fade",
+   "morph"
+  ],
+  "effects": [
+   "appear",
+   "fade_in",
+   "wipe_in",
+   "transparency",
+   "disappear",
+   "fade_out",
+   "lighten",
+   "darken",
+   "path_custom",
+   "line_color",
+   "wipe_out",
+   "fly_in"
+  ],
+  "charts": 1,
+  "tables": 4,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI",
+   "Segoe UI Semibold",
+   "Segoe UI Semilight",
+   "Arial"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#0078D4",
+   "#1A1A1A",
+   "#002050",
+   "#0078D7",
+   "#0D0D0D"
+  ],
+  "source": {
+   "author": "microsoft",
+   "url": "https://github.com/microsoft/sqlworkshops/blob/e836f4e866028db7fd7d1a66b88f79664a1f4eac/archived/ModernizeYourDatabases2019/slides/Modernize%20your%20database%20with%20SQL%20Server%202019.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 38,
+  "slug": "microsoft-build-dark",
+  "file": "decks/038-microsoft-build-dark.pptx",
+  "preview": "previews/038-microsoft-build-dark.jpg",
+  "category": "companies",
+  "style": "Сцена Microsoft Build: чёрный и голубой",
+  "take": "Конвейеры из карточек, анонсы, появление групп плавно и по порядку",
+  "lang": "en",
+  "slides": 16,
+  "ratio": "16:9",
+  "size_mb": 9.4,
+  "animated_slides": 15,
+  "transition_slides": 16,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "wipe_in",
+   "zoom_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI",
+   "Segoe UI Semibold",
+   "Segoe Sans Small",
+   "Segoe Sans Display Semibold"
+  ],
+  "palette": [
+   "#000000",
+   "#FFFFFF",
+   "#C03BC4",
+   "#8DC8E8",
+   "#36AAEE",
+   "#78C5F3"
+  ],
+  "source": {
+   "author": "olohmann",
+   "url": "https://github.com/olohmann/dark-theme-pptx/blob/5114a8763532000689f80d1316681b797f1cb24a/assets/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 39,
+  "slug": "dotnet-maui-workshop",
+  "file": "decks/039-dotnet-maui-workshop.pptx",
+  "preview": "previews/039-dotnet-maui-workshop.jpg",
+  "category": "companies",
+  "style": "Microsoft .NET MAUI: сиреневый градиент",
+  "take": "Схемы «один код, все устройства», анимация слоёв, код на слайде",
+  "lang": "en",
+  "slides": 46,
+  "ratio": "16:9",
+  "size_mb": 9.17,
+  "animated_slides": 19,
+  "transition_slides": 34,
+  "transitions": [
+   "fade",
+   "morph"
+  ],
+  "effects": [
+   "fade_in",
+   "path_custom",
+   "wipe_in",
+   "appear",
+   "fly_in",
+   "fade_out"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Calibri",
+   "Open Sans",
+   "Segoe UI Semibold",
+   "Segoe UI"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#00188F",
+   "#404040",
+   "#00BCF2",
+   "#000000",
+   "#D4D4D4"
+  ],
+  "source": {
+   "author": "dotnet-presentations",
+   "url": "https://github.com/dotnet-presentations/dotnet-maui-workshop/blob/4ee39d54476c83f7aa08bfba19c40058ff21119c/Slides/Workshop0%20-%20Introduction%20to%20.NET%20MAUI.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 40,
+  "slug": "what-is-dotnet",
+  "file": "decks/040-what-is-dotnet.pptx",
+  "preview": "previews/040-what-is-dotnet.jpg",
+  "category": "companies",
+  "style": "Microsoft .NET: фиолетовый",
+  "take": "Спидометры скорости, стрелка-таймлайн, орбита экосистемы",
+  "lang": "en",
+  "slides": 25,
+  "ratio": "16:9",
+  "size_mb": 5.56,
+  "animated_slides": 10,
+  "transition_slides": 24,
+  "transitions": [
+   "fade",
+   "morph"
+  ],
+  "effects": [
+   "fade_in",
+   "wipe_in",
+   "fly_in",
+   "path_custom",
+   "fade_out"
+  ],
+  "charts": 2,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI",
+   "Segoe UI Semilight",
+   "Calibri",
+   "Segoe UI Semibold"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#505050",
+   "#0078D7",
+   "#7030A0",
+   "#000000",
+   "#101128"
+  ],
+  "source": {
+   "author": "dotnet-presentations",
+   "url": "https://github.com/dotnet-presentations/home/blob/112080bcffa9a9b4e6ed45c501c5b791e9df82fc/.NET%20Intro/WhatIsdotNET.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 41,
+  "slug": "office-365-development",
+  "file": "decks/041-office-365-development.pptx",
+  "preview": "previews/041-office-365-development.jpg",
+  "category": "companies",
+  "style": "Microsoft Office: плоские сплошные цвета",
+  "take": "Номер главы на весь слайд, плитки, простые иллюстрации людей",
+  "lang": "en",
+  "slides": 45,
+  "ratio": "16:9",
+  "size_mb": 3.79,
+  "animated_slides": 15,
+  "transition_slides": 45,
+  "transitions": [
+   "fade",
+   "reveal"
+  ],
+  "effects": [
+   "wipe_in",
+   "fade_in",
+   "fly_in",
+   "peek_in",
+   "path_right",
+   "grow_shrink",
+   "appear"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI Black",
+   "Segoe UI",
+   "Segoe UI Light",
+   "Segoe UI Semibold"
+  ],
+  "palette": [
+   "#000000",
+   "#FFFFFF",
+   "#0078D7",
+   "#D83B01",
+   "#FF8C00",
+   "#797A7D"
+  ],
+  "source": {
+   "author": "OfficeDev",
+   "url": "https://github.com/OfficeDev/TrainingContent/blob/9f469a2448b713f2353357cc179fd6822e785cd2/SharePoint/AddIns/01%20Getting%20started%20with%20Add-ins%20for%20SharePoint/Getting%20started%20with%20SharePoint%20add-ins.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 42,
+  "slug": "exchange-public-folders",
+  "file": "decks/042-exchange-public-folders.pptx",
+  "preview": "previews/042-exchange-public-folders.jpg",
+  "category": "companies",
+  "style": "Доклад на конференции: синий город, morph",
+  "take": "Постоянный фон, поэтапная миграция, morph на всех слайдах",
+  "lang": "en",
+  "slides": 33,
+  "ratio": "16:9",
+  "size_mb": 5.65,
+  "animated_slides": 11,
+  "transition_slides": 33,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "appear",
+   "fly_in",
+   "wipe_in",
+   "zoom_in",
+   "path_custom",
+   "float_in",
+   "fade_in",
+   "fade_out",
+   "disappear"
+  ],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Courier New"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#0078D4",
+   "#FFFFFF",
+   "#0D0D0D",
+   "#737373",
+   "#282828"
+  ],
+  "source": {
+   "author": "Apoc70",
+   "url": "https://github.com/Apoc70/Presentations/blob/c8c8de09c94740b9900585b761e77d8137907938/2019%20-%20%20SPSCGN/Migrating%20Legacy%20Public%20Folders%20to%20Modern%20Public%20Folders%20and%20to%20Office%20365%20Groups.pptx",
+   "license": "CC0-1.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 43,
+  "slug": "scottish-summit-m365",
+  "file": "decks/043-scottish-summit-m365.pptx",
+  "preview": "previews/043-scottish-summit-m365.jpg",
+  "category": "companies",
+  "style": "Scottish Summit: чёрный и розовая клетка",
+  "take": "Фирменный шаблон конференции, иерархия ключей шифрования, анимация схем",
+  "lang": "en",
+  "slides": 58,
+  "ratio": "16:9",
+  "size_mb": 16.3,
+  "animated_slides": 35,
+  "transition_slides": 1,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "appear",
+   "fade_in",
+   "disappear",
+   "path_custom",
+   "path_arc",
+   "float_in",
+   "fly_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Courier New",
+   "Segoe UI Semibold",
+   "Calibri"
+  ],
+  "palette": [
+   "#E61873",
+   "#FFFFFF",
+   "#4472C4",
+   "#000000",
+   "#6C2A67",
+   "#404040"
+  ],
+  "source": {
+   "author": "Apoc70",
+   "url": "https://github.com/Apoc70/Presentations/blob/c8c8de09c94740b9900585b761e77d8137907938/2022%20-%20Scottish%20Summit/Thomas%20Stensitzki-Securing%20Microsoft%20365%20data%20with%20service%20encryption%20-%202022.pptx",
+   "license": "CC0-1.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 44,
+  "slug": "google-cloud-es",
+  "file": "decks/044-google-cloud-es.pptx",
+  "preview": "previews/044-google-cloud-es.jpg",
+  "category": "companies",
+  "style": "В стиле Google Cloud (неофициальный): четыре цвета",
+  "take": "Цвет = глава, карточки слоёв защиты, расчёт экономии; анимация на 23 слайдах",
+  "lang": "es",
+  "slides": 24,
+  "ratio": "16:9",
+  "size_mb": 0.99,
+  "animated_slides": 23,
+  "transition_slides": 24,
+  "transitions": [
+   "morph",
+   "gallery",
+   "fade",
+   "reveal",
+   "doors",
+   "cube"
+  ],
+  "effects": [
+   "wipe_in",
+   "shape_in",
+   "fade_in",
+   "split_in",
+   "dissolve_in",
+   "zoom_in",
+   "pulse"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Plus Jakarta Sans Medium",
+   "Plus Jakarta Sans",
+   "Plus Jakarta Sans SemiBold",
+   "Roboto Mono"
+  ],
+  "palette": [
+   "#5F6368",
+   "#202124",
+   "#FFFFFF",
+   "#DADCE0",
+   "#1A73E8",
+   "#4285F4"
+  ],
+  "source": {
+   "author": "SVN11X",
+   "url": "https://github.com/SVN11X/gcp-pptx-template/blob/7fd3eac1d50a66e269971f6a67a63a3604ade4c9/templates/plantilla-gcp-2026.potx",
+   "license": "Apache-2.0",
+   "note": "тип файла изменён с .potx на .pptx, содержимое прежнее"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 45,
+  "slug": "devfest-gke",
+  "file": "decks/045-devfest-gke.pptx",
+  "preview": "previews/045-devfest-gke.jpg",
+  "category": "companies",
+  "style": "Google DevFest: рамка, пастель, маскот",
+  "take": "64 слайда с morph: схема собирается по одному элементу",
+  "lang": "en",
+  "slides": 64,
+  "ratio": "16:9",
+  "size_mb": 5.81,
+  "animated_slides": 6,
+  "transition_slides": 64,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "fade_in",
+   "spin",
+   "grow_shrink"
+  ],
+  "charts": 0,
+  "tables": 2,
+  "videos": 1,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Courier New"
+  ],
+  "palette": [
+   "#1E1E1E",
+   "#1F2A22",
+   "#C3ECF6",
+   "#FFFFFF",
+   "#5F6368",
+   "#F0F0F0"
+  ],
+  "source": {
+   "author": "Sagar2366",
+   "url": "https://github.com/Sagar2366/devfest-pune-agent-substrate/blob/982e07d018e0b3675cd577dd2a67a5770fa4a06f/slides/DevFest-Pune-Idle-by-Design-v5.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 46,
+  "slug": "microsoft-copilot-roi",
+  "file": "decks/046-microsoft-copilot-roi.pptx",
+  "preview": "previews/046-microsoft-copilot-roi.jpg",
+  "category": "companies",
+  "style": "Microsoft: окупаемость Copilot, тёмно-синий",
+  "take": "Карточки ROI, доходность по уровням, цена бездействия, куда вложить дальше",
+  "lang": "en",
+  "slides": 9,
+  "ratio": "16:9",
+  "size_mb": 0.33,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 3,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Calibri",
+   "Cambria"
+  ],
+  "palette": [
+   "#CADCFC",
+   "#9AB0CC",
+   "#FFFFFF",
+   "#4FC3F7",
+   "#0F2647",
+   "#4ADE80"
+  ],
+  "source": {
+   "author": "microsoft",
+   "url": "https://github.com/microsoft/Analytics-Hub/blob/2686a404911ae64e2715278fcafa494d62462911/docs/tools/copilot-roi-calculator/preview/Copilot-ROI-Executive-Deck.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 47,
+  "slug": "destination-mars",
+  "file": "decks/047-destination-mars.pptx",
+  "preview": "previews/047-destination-mars.jpg",
+  "category": "motion",
+  "style": "Кинопрезентация: фото, 3D, morph",
+  "take": "Одна мысль на слайд, 3D-модель ровера, vortex и drape в ключевых местах",
+  "lang": "en",
+  "slides": 13,
+  "ratio": "16:9",
+  "size_mb": 9.21,
+  "animated_slides": 12,
+  "transition_slides": 13,
+  "transitions": [
+   "morph",
+   "fade",
+   "vortex",
+   "drape",
+   "cube",
+   "reveal",
+   "airplane",
+   "honeycomb",
+   "curtains",
+   "origami"
+  ],
+  "effects": [
+   "fade_in",
+   "zoom_in",
+   "float_in",
+   "wipe_in",
+   "path_custom",
+   "fade_out",
+   "fly_in",
+   "pulse",
+   "appear",
+   "grow_shrink",
+   "turntable_3d"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 1,
+  "fonts": [
+   "Inter",
+   "Outfit"
+  ],
+  "palette": [
+   "#C9CED9",
+   "#FFFFFF",
+   "#FF8A5B",
+   "#E4572E",
+   "#000000",
+   "#8A91A6"
+  ],
+  "source": {
+   "author": "docMentis",
+   "url": "https://github.com/docMentis/docmentis-udoc/blob/6fb6af73ff7308c41a03a10c7fedeb4cdb6fa0c0/packages/udoc-demo/public/pptx/destination-mars.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 48,
+  "slug": "green-irrigation-morph",
+  "file": "decks/048-green-irrigation-morph.pptx",
+  "preview": "previews/048-green-irrigation-morph.jpg",
+  "category": "motion",
+  "style": "Эко: объёмные листья и капли, morph",
+  "take": "Один объект ведёт через весь рассказ; анимация на 28 слайдах из 29",
+  "lang": "fr",
+  "slides": 29,
+  "ratio": "16:9",
+  "size_mb": 1.69,
+  "animated_slides": 28,
+  "transition_slides": 28,
+  "transitions": [
+   "morph",
+   "shape",
+   "ripple",
+   "push",
+   "split",
+   "doors",
+   "window",
+   "fly_through",
+   "cube",
+   "vortex",
+   "clock",
+   "cover"
+  ],
+  "effects": [
+   "wipe_in",
+   "fade_in",
+   "basic_zoom",
+   "float_in",
+   "path_up",
+   "fly_in",
+   "spin"
+  ],
+  "charts": 3,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Syne",
+   "Manrope"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#06331D",
+   "#0A9D52",
+   "#EEF8F0",
+   "#4F6357"
+  ],
+  "source": {
+   "author": "DevJ-58",
+   "url": "https://github.com/DevJ-58/pptx-soutenance-morph/blob/1575cf6c021b88668c1d8536a16ff5eebf1418bd/exemples/axi_power%20Seve.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 49,
+  "slug": "ink-gold-morph",
+  "file": "decks/049-ink-gold-morph.pptx",
+  "preview": "previews/049-ink-gold-morph.jpg",
+  "category": "motion",
+  "style": "Тушь и золото, morph",
+  "take": "Линии разрезают экран и собираются в карточки",
+  "lang": "zh",
+  "slides": 13,
+  "ratio": "16:9",
+  "size_mb": 7.6,
+  "animated_slides": 13,
+  "transition_slides": 6,
+  "transitions": [
+   "morph",
+   "fade"
+  ],
+  "effects": [
+   "fade_out",
+   "fly_in",
+   "fade_in",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Microsoft YaHei",
+   "KaiTi"
+  ],
+  "palette": [
+   "#DFC07A",
+   "#F7F1E3",
+   "#D1DCE9",
+   "#101B2E",
+   "#6B98B3",
+   "#1A2E44"
+  ],
+  "source": {
+   "author": "Neve-NingWei",
+   "url": "https://github.com/Neve-NingWei/kinetic-ppt-studio/blob/d8bf45fac809fa8f3b3fbf6f24287db4e0b98c7e/examples/daiqing-morph-typography/daiqing-morph-typography-showcase.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 50,
+  "slug": "keynote-transition-gallery",
+  "file": "decks/050-keynote-transition-gallery.pptx",
+  "preview": "previews/050-keynote-transition-gallery.jpg",
+  "category": "motion",
+  "style": "36 приёмов morph парами «до» и «после»",
+  "take": "Готовые заготовки: наезд, разлёт, стопка, переход с устройства на весь экран",
+  "lang": "en",
+  "slides": 73,
+  "ratio": "16:9",
+  "size_mb": 7.14,
+  "animated_slides": 30,
+  "transition_slides": 37,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "fade_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 1,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#F5F5F7",
+   "#8E8E93",
+   "#1F1F24",
+   "#111114"
+  ],
+  "source": {
+   "author": "libird259",
+   "url": "https://github.com/libird259/apple-keynote-ppt/blob/f3432a254e0c548c58bda264b0cc3361a7e63962/examples/transition_gallery/transition_gallery_36.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 51,
+  "slug": "aerocore-product-launch",
+  "file": "decks/051-aerocore-product-launch.pptx",
+  "preview": "previews/051-aerocore-product-launch.jpg",
+  "category": "motion",
+  "style": "Запуск устройства: чёрный фон, 3D-рендеры",
+  "take": "Облёт, разбор по слоям, экран прибора переезжает в телефон",
+  "lang": "en",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 12.26,
+  "animated_slides": 2,
+  "transition_slides": 19,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "fade_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 1,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#F2F5FA",
+   "#141926",
+   "#2997FF",
+   "#5AC8FA"
+  ],
+  "source": {
+   "author": "libird259",
+   "url": "https://github.com/libird259/apple-keynote-ppt/blob/f3432a254e0c548c58bda264b0cc3361a7e63962/examples/motion_showcase/aerocore_s1_live.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 52,
+  "slug": "aetherone-hardware-launch",
+  "file": "decks/052-aetherone-hardware-launch.pptx",
+  "preview": "previews/052-aetherone-hardware-launch.jpg",
+  "category": "motion",
+  "style": "Запуск устройства: чёрный и шампань",
+  "take": "Продукт не уходит с экрана, меняются ракурс и подпись; бенто в финале",
+  "lang": "en",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 9,
+  "transition_slides": 9,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "fade_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#C9B393",
+   "#8E8A82",
+   "#F5F3EE",
+   "#C4BFB6"
+  ],
+  "source": {
+   "author": "libird259",
+   "url": "https://github.com/libird259/apple-keynote-ppt/blob/f3432a254e0c548c58bda264b0cc3361a7e63962/examples/demo1_hardware_launch/demo1_aetherone_hardware_launch.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 53,
+  "slug": "lumenflow-software-launch",
+  "file": "decks/053-lumenflow-software-launch.pptx",
+  "preview": "previews/053-lumenflow-software-launch.jpg",
+  "category": "motion",
+  "style": "Запуск программы: стекло и синий",
+  "take": "Окно приложения растёт, дробится и переезжает на телефон",
+  "lang": "en",
+  "slides": 8,
+  "ratio": "16:9",
+  "size_mb": 1.59,
+  "animated_slides": 8,
+  "transition_slides": 7,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "fade_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#8FA5C7",
+   "#3898FF",
+   "#64D2FF",
+   "#F4F8FF"
+  ],
+  "source": {
+   "author": "libird259",
+   "url": "https://github.com/libird259/apple-keynote-ppt/blob/f3432a254e0c548c58bda264b0cc3361a7e63962/examples/demo2_software_launch/demo2_lumenflow_software_launch.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 54,
+  "slug": "inside-an-ai-agent",
+  "file": "decks/054-inside-an-ai-agent.pptx",
+  "preview": "previews/054-inside-an-ai-agent.jpg",
+  "category": "motion",
+  "style": "Схемы на тёмном, morph",
+  "take": "Узлы одной схемы перестраиваются в следующую: удобно объяснять процессы",
+  "lang": "en",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 10,
+  "transition_slides": 9,
+  "transitions": [
+   "morph",
+   "cut"
+  ],
+  "effects": [
+   "fade_in",
+   "grow_shrink",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Aptos Display"
+  ],
+  "palette": [
+   "#F2F1EC",
+   "#53D8FF",
+   "#222A36",
+   "#3A4656",
+   "#9CA9B8",
+   "#4472C4"
+  ],
+  "source": {
+   "author": "gauravvvvvvvvvv",
+   "url": "https://github.com/gauravvvvvvvvvv/office-mcp/blob/96e3182becad90917f8ba5b3e08f0f3d5fa43bf0/examples/inside-an-ai-agent.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 55,
+  "slug": "agentic-ai-keynote",
+  "file": "decks/055-agentic-ai-keynote.pptx",
+  "preview": "previews/055-agentic-ai-keynote.jpg",
+  "category": "motion",
+  "style": "Кейноут: тёмно-синий и сирень",
+  "take": "Переходы zoom, wipe, push; слоёная схема, цифры с увеличением",
+  "lang": "en",
+  "slides": 12,
+  "ratio": "16:9",
+  "size_mb": 0.67,
+  "animated_slides": 8,
+  "transition_slides": 12,
+  "transitions": [
+   "wipe",
+   "zoom",
+   "push"
+  ],
+  "effects": [
+   "float_in",
+   "zoom_in",
+   "grow_shrink",
+   "fly_in"
+  ],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Bahnschrift",
+   "Segoe UI",
+   "Consolas"
+  ],
+  "palette": [
+   "#F2D76D",
+   "#8777F3",
+   "#E7EBF9",
+   "#979AA8",
+   "#1F2951",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "ZaidMs96",
+   "url": "https://github.com/ZaidMs96/premium-animated-presentation/blob/de3aa683b7b81c9b55cfe65a28862d54711bad08/examples/output/agentic_ai_keynote_final.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 56,
+  "slug": "eiffel-tower-morph",
+  "file": "decks/056-eiffel-tower-morph.pptx",
+  "preview": "previews/056-eiffel-tower-morph.jpg",
+  "category": "motion",
+  "style": "43 шага morph без анимации объектов",
+  "take": "Таймлайн и таблицы собираются по одному элементу на слайд",
+  "lang": "en",
+  "slides": 43,
+  "ratio": "16:9",
+  "size_mb": 0.18,
+  "animated_slides": 0,
+  "transition_slides": 43,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial Black"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#D4D7DD",
+   "#000000",
+   "#1C2433"
+  ],
+  "source": {
+   "author": "Konst4638",
+   "url": "https://github.com/Konst4638/enhanced-slides/blob/00285925cf0f6aa4ad3f9a16a08ab4c3e138aa3f/examples/eiffel-tower.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 57,
+  "slug": "paper-proposal",
+  "file": "decks/057-paper-proposal.pptx",
+  "preview": "previews/057-paper-proposal.jpg",
+  "category": "motion",
+  "style": "Бумага, скотч, зелёный и охра",
+  "take": "Тактильные карточки, матрица приоритетов, диаграмма Венна, цикл",
+  "lang": "zh",
+  "slides": 9,
+  "ratio": "16:9",
+  "size_mb": 4.2,
+  "animated_slides": 7,
+  "transition_slides": 9,
+  "transitions": [
+   "fade",
+   "push",
+   "morph"
+  ],
+  "effects": [
+   "fade_in",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Noto Sans SC",
+   "Glow Sans SC Compressed ExtraBold"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#344B3D",
+   "#D7C68F",
+   "#F8F4E9",
+   "#3A352A"
+  ],
+  "source": {
+   "author": "sun04132941-cloud",
+   "url": "https://github.com/sun04132941-cloud/andy-ppt-playbook/blob/9ac26e7299f774acb1ae0bcb8712d640031302e7/examples/%E6%8A%8A%E6%8F%90%E6%A1%88%E6%91%8A%E5%BC%80%E6%9D%A5%E8%B0%88-%E5%85%B1%E5%88%9B%E7%89%88.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 58,
+  "slug": "beating-heart-3d",
+  "file": "decks/058-beating-heart-3d.pptx",
+  "preview": "previews/058-beating-heart-3d.jpg",
+  "category": "motion",
+  "style": "Родные 3D-модели PowerPoint",
+  "take": "Вращение и разрез модели через morph (в превью вместо моделей заглушки)",
+  "lang": "en",
+  "slides": 16,
+  "ratio": "16:9",
+  "size_mb": 0.27,
+  "animated_slides": 0,
+  "transition_slides": 4,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 9,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#004D5C",
+   "#F97316",
+   "#002A35",
+   "#4F81BD",
+   "#4F7D87"
+  ],
+  "source": {
+   "author": "GA16-24",
+   "url": "https://github.com/GA16-24/pptxforge/blob/0867280cf74a3c52906d81c77a90cb2d2be24410/examples/beating_heart/out/beating_heart.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 59,
+  "slug": "motion-exhibition-copper",
+  "file": "decks/059-motion-exhibition-copper.pptx",
+  "preview": "previews/059-motion-exhibition-copper.jpg",
+  "category": "motion",
+  "style": "Выставка анимаций: медь и крем",
+  "take": "30 слайдов: пути, порядок слов, prism и flip, пузырьки, 3D-круг",
+  "lang": "en",
+  "slides": 30,
+  "ratio": "16:9",
+  "size_mb": 0.11,
+  "animated_slides": 6,
+  "transition_slides": 12,
+  "transitions": [
+   "morph",
+   "cube",
+   "flip",
+   "doors",
+   "clock",
+   "reveal",
+   "pan",
+   "window",
+   "flash",
+   "push"
+  ],
+  "effects": [
+   "fade_in",
+   "path_custom",
+   "wipe_in",
+   "shape_in",
+   "dissolve_in",
+   "shape_out",
+   "dissolve_out",
+   "grow_shrink",
+   "spin"
+  ],
+  "charts": 12,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Georgia",
+   "Courier New"
+  ],
+  "palette": [
+   "#FAF1E2",
+   "#8E2D1F",
+   "#B53D2A",
+   "#80584A",
+   "#DEC0A5",
+   "#C67D5B"
+  ],
+  "source": {
+   "author": "hustcer",
+   "url": "https://github.com/hustcer/pptx-nova/blob/82502eabd724168492e7996cc0f3e1cde3efcb01/showcases/D5-Copper-Motion.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 60,
+  "slug": "motion-exhibition-signal",
+  "file": "decks/060-motion-exhibition-signal.pptx",
+  "preview": "previews/060-motion-exhibition-signal.jpg",
+  "category": "motion",
+  "style": "Выставка анимаций: тёмно-синий",
+  "take": "30 слайдов: window и flash, появление по слоям, 3D-графики, комбинированные оси",
+  "lang": "en",
+  "slides": 30,
+  "ratio": "16:9",
+  "size_mb": 0.11,
+  "animated_slides": 6,
+  "transition_slides": 12,
+  "transitions": [
+   "morph",
+   "window",
+   "flash",
+   "cube",
+   "flip",
+   "clock",
+   "doors",
+   "reveal",
+   "pan",
+   "push"
+  ],
+  "effects": [
+   "fade_in",
+   "path_custom",
+   "shape_in",
+   "dissolve_in",
+   "shape_out",
+   "dissolve_out",
+   "wipe_in",
+   "grow_shrink",
+   "spin"
+  ],
+  "charts": 12,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Courier New"
+  ],
+  "palette": [
+   "#20435E",
+   "#0E2638",
+   "#AEC0CE",
+   "#F2A36E",
+   "#FFFFFF",
+   "#C8583A"
+  ],
+  "source": {
+   "author": "hustcer",
+   "url": "https://github.com/hustcer/pptx-nova/blob/82502eabd724168492e7996cc0f3e1cde3efcb01/showcases/D6-Signal-Depth.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 61,
+  "slug": "motion-exhibition-electric",
+  "file": "decks/061-motion-exhibition-electric.pptx",
+  "preview": "previews/061-motion-exhibition-electric.jpg",
+  "category": "motion",
+  "style": "Выставка анимаций: лимонный и индиго",
+  "take": "30 слайдов: morph плиток, растяжение текста, Парето, узоры",
+  "lang": "en",
+  "slides": 30,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 6,
+  "transition_slides": 29,
+  "transitions": [
+   "fade",
+   "morph",
+   "flip",
+   "window",
+   "clock"
+  ],
+  "effects": [
+   "wipe_in",
+   "dissolve_out",
+   "path_custom",
+   "fade_in",
+   "fly_in",
+   "spin",
+   "grow_shrink"
+  ],
+  "charts": 10,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Courier New",
+   "Arial",
+   "Times New Roman",
+   "PingFang SC"
+  ],
+  "palette": [
+   "#1B2566",
+   "#DCD6C4",
+   "#E9E5DB",
+   "#F1EE2E",
+   "#E26B4A",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "hustcer",
+   "url": "https://github.com/hustcer/pptx-nova/blob/82502eabd724168492e7996cc0f3e1cde3efcb01/showcases/D2-Electric-Stage.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 62,
+  "slug": "pixel-agency-ru",
+  "file": "decks/062-pixel-agency-ru.pptx",
+  "preview": "previews/062-pixel-agency-ru.jpg",
+  "category": "motion",
+  "style": "На русском: ретро-окна, Unbounded",
+  "take": "Окна интерфейса, тарифы, таймлайн, курсор; всё с анимацией",
+  "lang": "ru",
+  "slides": 6,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 6,
+  "transition_slides": 5,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "float_in",
+   "zoom_in",
+   "fade_in",
+   "fly_in",
+   "wipe_in",
+   "expand"
+  ],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Unbounded ExtraBold",
+   "Cascadia Mono",
+   "Manrope SemiBold",
+   "Manrope ExtraBold"
+  ],
+  "palette": [
+   "#111111",
+   "#3A322B",
+   "#FBF5E9",
+   "#000000",
+   "#CDE5D7",
+   "#DCCBEA"
+  ],
+  "source": {
+   "author": "YanGaev2",
+   "url": "https://github.com/YanGaev2/slideml/blob/f499921a48b1aa63a6ad3895a10f405c86644d53/proto/calib/retro.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 63,
+  "slug": "neuron-pitch-ru",
+  "file": "decks/063-neuron-pitch-ru.pptx",
+  "preview": "previews/063-neuron-pitch-ru.jpg",
+  "category": "motion",
+  "style": "На русском: питч, аврора-градиент",
+  "take": "Проблема, четыре шага, рынок кругами, рост, раунд; карточки всплывают",
+  "lang": "ru",
+  "slides": 6,
+  "ratio": "16:9",
+  "size_mb": 0.04,
+  "animated_slides": 6,
+  "transition_slides": 6,
+  "transitions": [
+   "morph",
+   "fade"
+  ],
+  "effects": [
+   "float_in",
+   "fade_in",
+   "zoom_in",
+   "wipe_in"
+  ],
+  "charts": 2,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#19E3D6",
+   "#0A0F5C",
+   "#8A4DFF",
+   "#2E4BFF",
+   "#19C9E0"
+  ],
+  "source": {
+   "author": "YanGaev2",
+   "url": "https://github.com/YanGaev2/slideml/blob/f499921a48b1aa63a6ad3895a10f405c86644d53/proto/calib/aurora.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 64,
+  "slug": "solar-report-ru",
+  "file": "decks/064-solar-report-ru.pptx",
+  "preview": "previews/064-solar-report-ru.jpg",
+  "category": "motion",
+  "style": "На русском: отчёт по энергетике",
+  "take": "Фото и график рядом, цепочка из четырёх шагов, три вывода",
+  "lang": "ru",
+  "slides": 5,
+  "ratio": "16:9",
+  "size_mb": 0.3,
+  "animated_slides": 5,
+  "transition_slides": 5,
+  "transitions": [
+   "fade",
+   "morph"
+  ],
+  "effects": [
+   "fade_in",
+   "float_in",
+   "wipe_in",
+   "fly_in",
+   "zoom_in"
+  ],
+  "charts": 2,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Inter SemiBold",
+   "Inter"
+  ],
+  "palette": [
+   "#0F172A",
+   "#F59E0B",
+   "#FFFFFF",
+   "#1E293B",
+   "#F6F4EF",
+   "#B45309"
+  ],
+  "source": {
+   "author": "YanGaev2",
+   "url": "https://github.com/YanGaev2/slideml/blob/f499921a48b1aa63a6ad3895a10f405c86644d53/proto/calib/solar.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 65,
+  "slug": "digital-agency-circles",
+  "file": "decks/065-digital-agency-circles.pptx",
+  "preview": "previews/065-digital-agency-circles.jpg",
+  "category": "motion",
+  "style": "Чёрный и лаймовый, круги",
+  "take": "Круги меняют размер и место через morph: минимум элементов",
+  "lang": "en",
+  "slides": 7,
+  "ratio": "16:9",
+  "size_mb": 0.02,
+  "animated_slides": 0,
+  "transition_slides": 6,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Calibri Light",
+   "Calibri"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#C4FF00",
+   "#6A7888",
+   "#0D0E11",
+   "#3C404C",
+   "#171A20"
+  ],
+  "source": {
+   "author": "iOfficeAI",
+   "url": "https://github.com/iOfficeAI/OfficeCLI/blob/b7f745c47e596795ca699e083dc23a43eed23c88/skills/morph-ppt/reference/styles/dark--circle-digital/dark__circle_digital.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 66,
+  "slug": "diagonal-cut",
+  "file": "decks/066-diagonal-cut.pptx",
+  "preview": "previews/066-diagonal-cut.jpg",
+  "category": "motion",
+  "style": "Чёрный, оранжевый, жёлтый",
+  "take": "Диагональные плашки пересобираются на каждом слайде",
+  "lang": "en",
+  "slides": 5,
+  "ratio": "16:9",
+  "size_mb": 0.02,
+  "animated_slides": 0,
+  "transition_slides": 4,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI Black",
+   "Segoe UI"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#CCCCCC",
+   "#FF6600",
+   "#FFCC00",
+   "#1A1A1A",
+   "#333333"
+  ],
+  "source": {
+   "author": "iOfficeAI",
+   "url": "https://github.com/iOfficeAI/OfficeCLI/blob/b7f745c47e596795ca699e083dc23a43eed23c88/skills/morph-ppt/reference/styles/dark--diagonal-cut/dark__diagonal_cut.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 67,
+  "slug": "flat-city",
+  "file": "decks/067-flat-city.pptx",
+  "preview": "previews/067-flat-city.jpg",
+  "category": "motion",
+  "style": "Плоский город",
+  "take": "Город приближается, уменьшается и исчезает: morph как движение камеры",
+  "lang": "en",
+  "slides": 15,
+  "ratio": "16:9",
+  "size_mb": 9.2,
+  "animated_slides": 3,
+  "transition_slides": 14,
+  "transitions": [
+   "morph"
+  ],
+  "effects": [
+   "fade_in",
+   "appear"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "JFRockSolid",
+   "Palatino",
+   "Bauhaus 93",
+   "Marker Felt Thin"
+  ],
+  "palette": [
+   "#000000",
+   "#FFFFFF",
+   "#4472C4",
+   "#70AD47",
+   "#9F8E7E",
+   "#5B9BD5"
+  ],
+  "source": {
+   "author": "burkeholland",
+   "url": "https://github.com/burkeholland/powerpoints/blob/6605ca2e496a778b41e75902642b33849baa7597/city-template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 68,
+  "slug": "prismatic-dark",
+  "file": "decks/068-prismatic-dark.pptx",
+  "preview": "previews/068-prismatic-dark.jpg",
+  "category": "tech-dark",
+  "style": "Чёрно-синий, спектр призмы",
+  "take": "Схемы лучей и слоёв, неоновые цифры, рынок кругами, дорожная карта",
+  "lang": "ko",
+  "slides": 19,
+  "ratio": "16:9",
+  "size_mb": 0.16,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Geist Mono",
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Geist Mono Medium"
+  ],
+  "palette": [
+   "#E8EAF0",
+   "#22D3EE",
+   "#8A90A6",
+   "#D946EF",
+   "#FBBF24",
+   "#5A6078"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-prismatic-dark-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 69,
+  "slug": "ultramodern-launch",
+  "file": "decks/069-ultramodern-launch.pptx",
+  "preview": "previews/069-ultramodern-launch.jpg",
+  "category": "tech-dark",
+  "style": "Премьера техники: графит и мята",
+  "take": "Гигантские размеры с единицами, тонкие чертежи, диагональ как мотив",
+  "lang": "ko",
+  "slides": 19,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Archivo",
+   "Archivo Light",
+   "Archivo ExtraBold",
+   "Archivo SemiBold"
+  ],
+  "palette": [
+   "#5A5C66",
+   "#9A9CA6",
+   "#F4F4F6",
+   "#3A3C46",
+   "#13141A",
+   "#2EE6A6"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-altezza-ultramodern-keynote/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 70,
+  "slug": "chip-engineering",
+  "file": "decks/070-chip-engineering.pptx",
+  "preview": "previews/070-chip-engineering.jpg",
+  "category": "tech-dark",
+  "style": "Инженерный обзор: почти чёрный и сирень",
+  "take": "Критерии приёмки, выход годных, водопад себестоимости, слайд одной цифры",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.17,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 9,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Geist Mono",
+   "Pretendard",
+   "Geist Mono Medium",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#9CA3AF",
+   "#6B7280",
+   "#26262C",
+   "#F4F4F5",
+   "#3F3F48",
+   "#8B7BF0"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-engineered-dark-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 71,
+  "slug": "blueprint",
+  "file": "decks/071-blueprint.pptx",
+  "preview": "previews/071-blueprint.jpg",
+  "category": "tech-dark",
+  "style": "Чертёж на синьке",
+  "take": "Рамка со штампом, выноски, уровни инфраструктуры, этапы строительства",
+  "lang": "ko",
+  "slides": 19,
+  "ratio": "16:9",
+  "size_mb": 0.27,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 5,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Geist Mono",
+   "Pretendard",
+   "Geist Mono Medium",
+   "Geist Mono Light"
+  ],
+  "palette": [
+   "#4FC8E8",
+   "#8FA3C8",
+   "#E8EEF7",
+   "#2A4A8C",
+   "#0E1B3D",
+   "#3A5DA0"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-blueprint-schematic-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 72,
+  "slug": "cinematic-dawn",
+  "file": "decks/072-cinematic-dawn.pptx",
+  "preview": "previews/072-cinematic-dawn.jpg",
+  "category": "tech-dark",
+  "style": "Кино: чёрный и золотой свет",
+  "take": "Акты вместо разделов, один график на сцену, fade на всех слайдах",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.13,
+  "animated_slides": 0,
+  "transition_slides": 20,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 3,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "IBM Plex Mono",
+   "Pretendard Light",
+   "Manrope Light"
+  ],
+  "palette": [
+   "#8A8A8E",
+   "#E8B341",
+   "#F5F5F7",
+   "#262626",
+   "#F2CE7A",
+   "#4A4A4E"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-cinematic-keynote-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 73,
+  "slug": "vivid-gradient-roadmap",
+  "file": "decks/073-vivid-gradient-roadmap.pptx",
+  "preview": "previews/073-vivid-gradient-roadmap.jpg",
+  "category": "tech-dark",
+  "style": "Фиолетово-синий градиент",
+  "take": "Одна кривая роста проходит через весь рассказ, огромные номера глав",
+  "lang": "ko",
+  "slides": 18,
+  "ratio": "16:9",
+  "size_mb": 0.17,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Archivo SemiBold",
+   "Pretendard SemiBold",
+   "Archivo ExtraBold"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#C8BFD7",
+   "#9C8EB8",
+   "#5A4088",
+   "#7DF9FF",
+   "#06B6D4"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-vivid-gradient-future/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 74,
+  "slug": "dark-infra-talk",
+  "file": "decks/074-dark-infra-talk.pptx",
+  "preview": "previews/074-dark-infra-talk.jpg",
+  "category": "tech-dark",
+  "style": "Доклад об инфраструктуре: чёрный и мята, Geist",
+  "take": "Задержка «было и стало», каскад запросов, код, схема кэша",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.16,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 7,
+  "tables": 4,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Geist Mono",
+   "Geist",
+   "Geist SemiBold",
+   "Geist Mono Medium"
+  ],
+  "palette": [
+   "#8A8F9A",
+   "#3A3D45",
+   "#E4E6EB",
+   "#3DF5E0",
+   "#2A2D35",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-dark-tech/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 75,
+  "slug": "glassmorphism",
+  "file": "decks/075-glassmorphism.pptx",
+  "preview": "previews/075-glassmorphism.jpg",
+  "category": "tech-dark",
+  "style": "Матовое стекло и сферы",
+  "take": "Полупрозрачные карточки, слои устройства, мягкие пастельные развороты",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.13,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 3,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Pretendard Light",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#1A1A2E",
+   "#3A3A52",
+   "#B4B6D3",
+   "#7B5BFF",
+   "#B6B7C7"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-glassmorphism/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 76,
+  "slug": "ai-agent-os",
+  "file": "decks/076-ai-agent-os.pptx",
+  "preview": "previews/076-ai-agent-os.jpg",
+  "category": "tech-dark",
+  "style": "Архитектура агентов: тёмно-синий",
+  "take": "Цепочка, ветвление, оркестратор, контрольные точки: схемы процессов",
+  "lang": "en",
+  "slides": 12,
+  "ratio": "16:9",
+  "size_mb": 0.06,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Consolas",
+   "Aptos"
+  ],
+  "palette": [
+   "#20364B",
+   "#8EA5BC",
+   "#36D8E8",
+   "#F3F7FB",
+   "#0E1D30",
+   "#FFBF69"
+  ],
+  "source": {
+   "author": "sunchaokun",
+   "url": "https://github.com/sunchaokun/PPT-Design-Skill/blob/cbf7ef1324a026b29e2b77b71e2034554ddd3e22/examples/site/downloads/ai_agent_operating_system.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 77,
+  "slug": "hands-on-deck",
+  "file": "decks/077-hands-on-deck.pptx",
+  "preview": "previews/077-hands-on-deck.jpg",
+  "category": "tech-dark",
+  "style": "Чёрный и янтарь, засечки с курсивом",
+  "take": "Акцент курсивом в заголовке, крупные суммы, тонкие линии",
+  "lang": "en",
+  "slides": 18,
+  "ratio": "16:9",
+  "size_mb": 3.25,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "JetBrains Mono",
+   "Fraunces"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#E8A33D",
+   "#FFFFFF",
+   "#C9BDA6",
+   "#FFFEFB",
+   "#8A8A84"
+  ],
+  "source": {
+   "author": "EveryInc",
+   "url": "https://github.com/EveryInc/hands-on-deck/blob/a24b996ecff6393ccf39c4fee2b88c493fb0b693/evals/assets/two-world-reskin-input.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 78,
+  "slug": "luxury-lumiere",
+  "file": "decks/078-luxury-lumiere.pptx",
+  "preview": "previews/078-luxury-lumiere.jpg",
+  "category": "editorial",
+  "style": "Люкс: свет, тень, латунь",
+  "take": "Воздух, каталог материалов, спокойные графики, свет как графика",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 20,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 4,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Bodoni Moda",
+   "Noto Serif KR",
+   "Pretendard",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#1A1814",
+   "#8C887E",
+   "#A8884E",
+   "#DBD9D2",
+   "#48453E",
+   "#BEBAB3"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-luxury-editorial-serif/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 79,
+  "slug": "nocturne",
+  "file": "decks/079-nocturne.pptx",
+  "preview": "previews/079-nocturne.jpg",
+  "category": "editorial",
+  "style": "Чёрный и золото, Cormorant",
+  "take": "Римские цифры глав, тонкие рамки, контурные иллюстрации",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 20,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 4,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard Light",
+   "Cormorant Garamond",
+   "Pretendard",
+   "Cormorant Garamond Light"
+  ],
+  "palette": [
+   "#8E8A82",
+   "#050505",
+   "#C9A36A",
+   "#3A3A3C",
+   "#EDEAE3",
+   "#8C724A"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-dark-luxury-keynote/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 80,
+  "slug": "keynote-minimal",
+  "file": "decks/080-keynote-minimal.pptx",
+  "preview": "previews/080-keynote-minimal.jpg",
+  "category": "editorial",
+  "style": "Минимализм в духе презентаций Apple",
+  "take": "Фраза и одно доказательство: график, чип, толщина, цена",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.12,
+  "animated_slides": 0,
+  "transition_slides": 20,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 4,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Pretendard Medium"
+  ],
+  "palette": [
+   "#6E6E73",
+   "#86868B",
+   "#FFFFFF",
+   "#0071E3",
+   "#1D1D1F",
+   "#2997FF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-keynote-minimal-fullbleed/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 81,
+  "slug": "calm-minimal",
+  "file": "decks/081-calm-minimal.pptx",
+  "preview": "previews/081-calm-minimal.jpg",
+  "category": "editorial",
+  "style": "Тёплый минимализм",
+  "take": "Скруглённые поля, концентрические круги, цифра и одна строка",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 3,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Plus Jakarta Sans",
+   "Plus Jakarta Sans SemiBold",
+   "Hanken Grotesk SemiBold",
+   "Hanken Grotesk Medium"
+  ],
+  "palette": [
+   "#B79B86",
+   "#4A4540",
+   "#8C857C",
+   "#FFFFFF",
+   "#D3CABF",
+   "#EDE8E0"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-kula-minimalist-keynote/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 82,
+  "slug": "editorial-magazine",
+  "file": "decks/082-editorial-magazine.pptx",
+  "preview": "previews/082-editorial-magazine.jpg",
+  "category": "editorial",
+  "style": "Журнал: Playfair, чёрный и красный",
+  "take": "Колонки, буквица, разворот «год в цифрах», цитата на цвете",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Source Serif 4",
+   "Source Serif 4 SemiBold",
+   "Playfair Display"
+  ],
+  "palette": [
+   "#1C1B19",
+   "#FBFAF7",
+   "#8A8782",
+   "#C9C5BC",
+   "#4A4844",
+   "#A8312A"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-editorial-magazine/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 83,
+  "slug": "golden-grid",
+  "file": "decks/083-golden-grid.pptx",
+  "preview": "previews/083-golden-grid.jpg",
+  "category": "editorial",
+  "style": "Золотое сечение: белый, чёрный, оливковый",
+  "take": "Спираль как сетка, пропорции 1,618, спокойные диаграммы",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 20,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 4,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard Medium",
+   "Pretendard SemiBold"
+  ],
+  "palette": [
+   "#161616",
+   "#6E6E68",
+   "#B5A642",
+   "#9A9A94",
+   "#FAFAF8",
+   "#C4C4BE"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-every-golden-grid-keynote/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 84,
+  "slug": "swiss-bold",
+  "file": "decks/084-swiss-bold.pptx",
+  "preview": "previews/084-swiss-bold.jpg",
+  "category": "editorial",
+  "style": "Швейцарский стиль: оранжевый, синий, чёрный",
+  "take": "Огромный набор, стрелка на пол-слайда, таблицы как указатели",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.14,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Archivo Black",
+   "Pretendard",
+   "Pretendard SemiBold",
+   "Archivo Medium"
+  ],
+  "palette": [
+   "#111111",
+   "#494947",
+   "#F2F0EB",
+   "#767573",
+   "#A3A29F",
+   "#C5C3BF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-swiss-editorial-bold/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 85,
+  "slug": "product-story-clay",
+  "file": "decks/085-product-story-clay.pptx",
+  "preview": "previews/085-product-story-clay.jpg",
+  "category": "editorial",
+  "style": "История предмета: терракота и крем",
+  "take": "Чертёж с выносками, материалы, комплектации, сравнение моделей",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Pretendard Medium",
+   "Source Serif 4 SemiBold",
+   "Pretendard SemiBold"
+  ],
+  "palette": [
+   "#7A7164",
+   "#1F1B16",
+   "#DAD3C4",
+   "#B5503A",
+   "#F7F4EE",
+   "#9B917F"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-editorial-product-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 86,
+  "slug": "louvre-abu-dhabi",
+  "file": "decks/086-louvre-abu-dhabi.pptx",
+  "preview": "previews/086-louvre-abu-dhabi.jpg",
+  "category": "editorial",
+  "style": "Архитектура: фото и линии",
+  "take": "Фото в сетке, геометрия купола, тёмные паузы между разворотами",
+  "lang": "en",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 7.78,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial Narrow",
+   "Georgia",
+   "Arial"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#B18C58",
+   "#7D9499",
+   "#6F8991",
+   "#49636C",
+   "#38535D"
+  ],
+  "source": {
+   "author": "sunchaokun",
+   "url": "https://github.com/sunchaokun/PPT-Design-Skill/blob/cbf7ef1324a026b29e2b77b71e2034554ddd3e22/examples/site/downloads/louvre_abudhabi_complete.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 87,
+  "slug": "swiss-grid-systems",
+  "file": "decks/087-swiss-grid-systems.pptx",
+  "preview": "previews/087-swiss-grid-systems.jpg",
+  "category": "editorial",
+  "style": "Сетка: белый, чёрный, красный; с анимацией",
+  "take": "Таймлайн, сравнение шрифтов, типы сеток, много пустоты",
+  "lang": "zh",
+  "slides": 14,
+  "ratio": "16:9",
+  "size_mb": 1.56,
+  "animated_slides": 14,
+  "transition_slides": 14,
+  "transitions": [
+   "fade",
+   "wipe"
+  ],
+  "effects": [
+   "fade_in",
+   "wipe_in",
+   "split_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Arial Black",
+   "Consolas"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#666666",
+   "#D9251D",
+   "#999999",
+   "#E8E8E8",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "huystackai",
+   "url": "https://github.com/huystackai/ppt-master/blob/05bc05781b033419e5823903ff702d6188cd5335/examples/ppt169_swiss_grid_systems/exports/swiss_grid_systems.pptx",
+   "license": "MIT",
+   "note": "добавлен недостающий образец заметок, слайды прежние"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 88,
+  "slug": "neo-brutalism",
+  "file": "decks/088-neo-brutalism.pptx",
+  "preview": "previews/088-neo-brutalism.jpg",
+  "category": "creative",
+  "style": "Необрутализм: жёлтый, красный, синий",
+  "take": "Толстые контуры, жёсткие тени, плакатные цифры",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Archivo Black",
+   "Archivo SemiBold",
+   "Archivo ExtraBold",
+   "IBM Plex Mono"
+  ],
+  "palette": [
+   "#0A0A0A",
+   "#FFFFFF",
+   "#FFE14D",
+   "#FF5A36",
+   "#4D4D4D",
+   "#2D5BFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-neo-brutalism/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 89,
+  "slug": "bauhaus",
+  "file": "decks/089-bauhaus.pptx",
+  "preview": "previews/089-bauhaus.jpg",
+  "category": "creative",
+  "style": "Баухаус: круг, квадрат, треугольник",
+  "take": "Простые фигуры работают как графики и навигация",
+  "lang": "ko",
+  "slides": 21,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 4,
+  "tables": 2,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Poppins Bold",
+   "Pretendard",
+   "Pretendard Medium",
+   "Pretendard SemiBold"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#6E6A62",
+   "#F0EDE4",
+   "#CFCABD",
+   "#D62828",
+   "#1D4ED8"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-bauhaus-geometric/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 90,
+  "slug": "soundwave",
+  "file": "decks/090-soundwave.pptx",
+  "preview": "previews/090-soundwave.jpg",
+  "category": "creative",
+  "style": "Музыка: чёрный, коралл, фиолетовый",
+  "take": "Данные как звуковая волна, рейтинг полосами, кольцо",
+  "lang": "ko",
+  "slides": 20,
+  "ratio": "16:9",
+  "size_mb": 0.15,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 5,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Pretendard",
+   "Anton",
+   "Archivo Bold",
+   "Pretendard SemiBold"
+  ],
+  "palette": [
+   "#121212",
+   "#8A8A8A",
+   "#FF6B4A",
+   "#7B3FF2",
+   "#3A3A3A",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "epoko77-ai",
+   "url": "https://github.com/epoko77-ai/design-diversity/blob/4435fb31c22be72eaa52463ede159aef1c18125e/design-packs/ppt-expressive-soundwave-deck/template.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 91,
+  "slug": "hackathon-pitch-ru",
+  "file": "decks/091-hackathon-pitch-ru.pptx",
+  "preview": "previews/091-hackathon-pitch-ru.jpg",
+  "category": "creative",
+  "style": "На русском: лайм и синий, вырезки",
+  "take": "Дерево целей, BPMN, дашборд причин; дерзкая вёрстка",
+  "lang": "ru",
+  "slides": 14,
+  "ratio": "16:9",
+  "size_mb": 6.07,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Cascadia Code",
+   "Arial Black",
+   "Calibri",
+   "Oswald"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#111111",
+   "#000000",
+   "#C4FF00",
+   "#3020FF",
+   "#4285F4"
+  ],
+  "source": {
+   "author": "nogcoJlHyx",
+   "url": "https://github.com/nogcoJlHyx/Presentation/blob/2a0a71edacc01e8888d269d4d123c1d13df27999/decks/03-hackathon-problem-solving/hackathon_pitch.pptx",
+   "license": "CC-BY-4.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 92,
+  "slug": "neurobiology-ru",
+  "file": "decks/092-neurobiology-ru.pptx",
+  "preview": "previews/092-neurobiology-ru.jpg",
+  "category": "creative",
+  "style": "На русском: научпоп, чёрно-белый",
+  "take": "Одна метафора на слайд, индикатор самоконтроля, паузы",
+  "lang": "ru",
+  "slides": 15,
+  "ratio": "16:9",
+  "size_mb": 0.46,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Bahnschrift Light Condensed",
+   "Arial Black",
+   "Bahnschrift Condensed",
+   "Monotype Corsiva"
+  ],
+  "palette": [
+   "#4472C4",
+   "#FFFFFF",
+   "#000000",
+   "#70AD47",
+   "#A5A5A5"
+  ],
+  "source": {
+   "author": "nogcoJlHyx",
+   "url": "https://github.com/nogcoJlHyx/Presentation/blob/2a0a71edacc01e8888d269d4d123c1d13df27999/decks/02-neurobiology-ted-talk/neurobiology_presentation.pptx",
+   "license": "CC-BY-4.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 93,
+  "slug": "risograph",
+  "file": "decks/093-risograph.pptx",
+  "preview": "previews/093-risograph.jpg",
+  "category": "creative",
+  "style": "Ризограф: синий, розовый, охра",
+  "take": "Сдвиг печати, цепочка шагов, Венн: всё родными фигурами",
+  "lang": "en",
+  "slides": 5,
+  "ratio": "16:9",
+  "size_mb": 0.04,
+  "animated_slides": 0,
+  "transition_slides": 5,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Consolas"
+  ],
+  "palette": [
+   "#1A1A1A",
+   "#1E4DBC",
+   "#FF5C8A",
+   "#F5EFE0",
+   "#5A5A5A",
+   "#EAE2CC"
+  ],
+  "source": {
+   "author": "LearnPrompt",
+   "url": "https://github.com/LearnPrompt/humanize-ppt/blob/ff96752c04ce4902d9a714da9fb72db6c1fb4f4b/docs/showcase/ppt-master-native/en/humanize-ppt-master-showcase-en.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 94,
+  "slug": "pixel-git",
+  "file": "decks/094-pixel-git.pptx",
+  "preview": "previews/094-pixel-git.jpg",
+  "category": "creative",
+  "style": "Пиксель-арт, неон на чёрном",
+  "take": "Сложная тема как игра: карта веток, уровни, полосы прогресса",
+  "lang": "zh",
+  "slides": 10,
+  "ratio": "16:9",
+  "size_mb": 0.08,
+  "animated_slides": 0,
+  "transition_slides": 10,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Consolas",
+   "Segoe UI"
+  ],
+  "palette": [
+   "#39FF14",
+   "#8B949E",
+   "#FF2E97",
+   "#E6EDF3",
+   "#0D1117",
+   "#30363D"
+  ],
+  "source": {
+   "author": "AIPMAndy",
+   "url": "https://github.com/AIPMAndy/PPTskill/blob/83ff4fb6c1bfec38d74589fccc24cb712ea81458/examples/ppt169_%E5%83%8F%E7%B4%A0%E9%A3%8E_git_introduction/ppt169_%E5%83%8F%E7%B4%A0%E9%A3%8E_git_introduction.pptx",
+   "license": "MIT",
+   "note": "добавлен недостающий образец заметок, слайды прежние"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 95,
+  "slug": "consulting-patterns-60",
+  "file": "decks/095-consulting-patterns-60.pptx",
+  "preview": "previews/095-consulting-patterns-60.jpg",
+  "category": "libraries",
+  "style": "60 схем: белый, тёмно-синий, красный штрих",
+  "take": "Цепочка ценности, дорожки, дерево решений, гантели, бенто",
+  "lang": "ko",
+  "slides": 60,
+  "ratio": "16:9",
+  "size_mb": 0.29,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 9,
+  "tables": 7,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Noto Sans CJK KR"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#64748B",
+   "#20242C",
+   "#000000",
+   "#D8DFE8"
+  ],
+  "source": {
+   "author": "bbong95",
+   "url": "https://github.com/bbong95/consulting-ppt-master/blob/c495d4a1d741b8e790f156ecca3b3b5bb421a880/skills/consulting-ppt-master/assets/elite-pattern-gallery.pptx",
+   "license": "MIT",
+   "note": "лицензия указана в README репозитория"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 96,
+  "slug": "frameworks-22",
+  "file": "decks/096-frameworks-22.pptx",
+  "preview": "previews/096-frameworks-22.jpg",
+  "category": "libraries",
+  "style": "22 фреймворка",
+  "take": "Матрицы 2×2, шары Харви, «от и к», фазы, светофоры, метрики",
+  "lang": "en",
+  "slides": 22,
+  "ratio": "16:9",
+  "size_mb": 0.1,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 4,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Consolas"
+  ],
+  "palette": [
+   "#1F2328",
+   "#D9DDE3",
+   "#2F5BD3",
+   "#5E6672",
+   "#3D4450",
+   "#F4F5F7"
+  ],
+  "source": {
+   "author": "jeonghun-app",
+   "url": "https://github.com/jeonghun-app/pptx-deck-skill/blob/6769affb7341af6df23c011e73dba1e15bae0c5c/docs/examples/frameworks.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 97,
+  "slug": "chart-exhibits-19",
+  "file": "decks/097-chart-exhibits-19.pptx",
+  "preview": "previews/097-chart-exhibits-19.jpg",
+  "category": "libraries",
+  "style": "19 графиков с выводом в заголовке",
+  "take": "Выделенный столбец, водопад, прогноз пунктиром, малые множители",
+  "lang": "en",
+  "slides": 19,
+  "ratio": "16:9",
+  "size_mb": 0.17,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 12,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Consolas"
+  ],
+  "palette": [
+   "#2F5BD3",
+   "#5E6672",
+   "#1F2328",
+   "#D9DDE3",
+   "#3D4450",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "jeonghun-app",
+   "url": "https://github.com/jeonghun-app/pptx-deck-skill/blob/6769affb7341af6df23c011e73dba1e15bae0c5c/docs/examples/exhibits.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 98,
+  "slug": "aws-reference-architectures",
+  "file": "decks/098-aws-reference-architectures.pptx",
+  "preview": "previews/098-aws-reference-architectures.jpg",
+  "category": "libraries",
+  "style": "5 эталонных схем AWS",
+  "take": "Сетевые схемы родными фигурами: сервисы, зоны, потоки, шаги",
+  "lang": "en",
+  "slides": 5,
+  "ratio": "16:9",
+  "size_mb": 0.37,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial"
+  ],
+  "palette": [
+   "#232F3E",
+   "#00A4A6",
+   "#545B64",
+   "#FFFFFF",
+   "#7AA116",
+   "#8C4FFF"
+  ],
+  "source": {
+   "author": "conft2k",
+   "url": "https://github.com/conft2k/skill-aws-arch-diagram/blob/e41acb45a322ea055e1b90d66bd68b888781891e/docs/examples/reference-architectures.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 99,
+  "slug": "dark-layouts-64",
+  "file": "decks/099-dark-layouts-64.pptx",
+  "preview": "previews/099-dark-layouts-64.jpg",
+  "category": "libraries",
+  "style": "64 тёмных макета",
+  "take": "SWOT, риски, готовность потоков, «было и стало», ретроспектива",
+  "lang": "en",
+  "slides": 64,
+  "ratio": "16:9",
+  "size_mb": 0.19,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Segoe UI"
+  ],
+  "palette": [
+   "#4F81BD",
+   "#FFFFFF",
+   "#60A5FA",
+   "#F8FAFC",
+   "#93A1B8",
+   "#2C3854"
+  ],
+  "source": {
+   "author": "prayush-gupta",
+   "url": "https://github.com/prayush-gupta/ppt-maker/blob/dfaf9a398bcaf69ac6af19c5c0ba474809fab539/layout_templates/presentation_layout_templates.pptx",
+   "license": "MIT"
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "n": 100,
+  "slug": "remix-icons",
+  "file": "decks/100-remix-icons.pptx",
+  "preview": "previews/100-remix-icons.jpg",
+  "category": "libraries",
+  "style": "Иконки Remix для PowerPoint",
+  "take": "45 слайдов векторных иконок: перекрашиваются под тему",
+  "lang": "en",
+  "slides": 45,
+  "ratio": "16:9",
+  "size_mb": 0.49,
+  "animated_slides": 0,
+  "transition_slides": 0,
+  "transitions": [],
+  "effects": [],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Arial",
+   "Open Sans",
+   "Microsoft YaHei",
+   "Helvetica Neue"
+  ],
+  "palette": [
+   "#000000",
+   "#FFFFFF",
+   "#C0C8D1",
+   "#EB4726",
+   "#9DA7B7",
+   "#3B3D3D"
+  ],
+  "source": {
+   "author": "Remix-Design",
+   "url": "https://github.com/Remix-Design/RemixIcon-Slides/blob/0f23b3bcff4d66fc3eda7629d5b55707ec0f9e74/RemixIcon_v1.1.1.pptx",
+   "license": "Apache-2.0"
+  },
+  "added": "2026-12-15"
+ }
+]
