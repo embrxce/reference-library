@@ -76,7 +76,7 @@
 | 56 | [eiffel-tower-morph](previews/056-eiffel-tower-morph.jpg) | 43 шага morph без анимации объектов | Таймлайн и таблицы собираются по одному элементу на слайд | 43 / 0 | morph | en |
 | 57 | [paper-proposal](previews/057-paper-proposal.jpg) | Бумага, скотч, зелёный и охра | Тактильные карточки, матрица приоритетов, диаграмма Венна, цикл | 9 / 7 | fade, push, morph | zh |
 | 58 | [beating-heart-3d](previews/058-beating-heart-3d.jpg) | Родные 3D-модели PowerPoint | Вращение и разрез модели через morph (в превью вместо моделей заглушки) | 16 / 0 | morph | en |
-| 59 | [motion-exhibition-copper](previews/059-motion-exhibition-copper.jpg) | Выставка анимаций: медь и крем | 30 слайдов: пути, порядок слов, prism и flip, пузырьки, 3D-круг | 30 / 6 | morph, cube, flip, doors, clock | en |
+| 59 | [motion-exhibition-copper](previews/059-motion-exhibition-copper.jpg) | Выставка анимаций: медь и крем | 30 слайдов: пути, порядок слов, cube и flip, пузырьки, 3D-круг | 30 / 6 | morph, cube, flip, doors, clock | en |
 | 60 | [motion-exhibition-signal](previews/060-motion-exhibition-signal.jpg) | Выставка анимаций: тёмно-синий | 30 слайдов: window и flash, появление по слоям, 3D-графики, комбинированные оси | 30 / 6 | morph, window, flash, cube, flip | en |
 | 61 | [motion-exhibition-electric](previews/061-motion-exhibition-electric.jpg) | Выставка анимаций: лимонный и индиго | 30 слайдов: morph плиток, растяжение текста, Парето, узоры | 30 / 6 | fade, morph, flip, window, clock | en |
 | 62 | [pixel-agency-ru](previews/062-pixel-agency-ru.jpg) | На русском: ретро-окна, Unbounded | Окна интерфейса, тарифы, таймлайн, курсор; всё с анимацией | 6 / 6 | morph | ru |
@@ -133,8 +133,8 @@
 | № | Презентация | Стиль | Что взять | Слайды | Переходы | Язык |
 |--:|---|---|---|---|---|---|
 | 95 | [consulting-patterns-60](previews/095-consulting-patterns-60.jpg) | 60 схем: белый, тёмно-синий, красный штрих | Цепочка ценности, дорожки, дерево решений, гантели, бенто | 60 / 0 | – | ko |
-| 96 | [frameworks-22](previews/096-frameworks-22.jpg) | 22 фреймворка | Матрицы 2×2, шары Харви, «от и к», фазы, светофоры, метрики | 22 / 0 | – | en |
-| 97 | [chart-exhibits-19](previews/097-chart-exhibits-19.jpg) | 19 графиков с выводом в заголовке | Выделенный столбец, водопад, прогноз пунктиром, малые множители | 19 / 0 | – | en |
+| 96 | [frameworks-22](previews/096-frameworks-22.jpg) | 22 слайда: фреймворки и матрицы | Матрицы 2×2, шары Харви, «от и к», фазы, светофоры, метрики | 22 / 0 | – | en |
+| 97 | [chart-exhibits-19](previews/097-chart-exhibits-19.jpg) | 19 слайдов: графики с выводом в заголовке | Выделенный столбец, водопад, прогноз пунктиром, малые множители | 19 / 0 | – | en |
 | 98 | [aws-reference-architectures](previews/098-aws-reference-architectures.jpg) | 5 эталонных схем AWS | Сетевые схемы родными фигурами: сервисы, зоны, потоки, шаги | 5 / 0 | – | en |
 | 99 | [dark-layouts-64](previews/099-dark-layouts-64.jpg) | 64 тёмных макета | SWOT, риски, готовность потоков, «было и стало», ретроспектива | 64 / 0 | – | en |
 | 100 | [remix-icons](previews/100-remix-icons.jpg) | Иконки Remix для PowerPoint | 45 слайдов векторных иконок: перекрашиваются под тему | 45 / 0 | – | en |
