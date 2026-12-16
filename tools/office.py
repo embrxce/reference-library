@@ -173,7 +173,7 @@ def save(k, items):
     # указатель «какой документ нужен → номер»
     by = collections.defaultdict(list)
     for d in items: by[d["kind"]].append(d["n"])
-    idx = [f"# Какой {K['noun']} нужен → номер", "", "| Вид | Номера |", "|---|---|"] + [f"| {kd} | {', '.join(map(str, ns))} |" for kd, ns in sorted(by.items())]
+    idx = [f"# Что нужно → номер", "", "| Вид | Номера |", "|---|---|"] + [f"| {kd} | {', '.join(map(str, ns))} |" for kd, ns in sorted(by.items())]
     (base(k) / "TYPES.md").write_text("\n".join(idx) + "\n", "utf8")
 
 

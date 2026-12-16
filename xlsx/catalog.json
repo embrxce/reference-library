@@ -1,0 +1,622 @@
+[
+ {
+  "n": 1,
+  "slug": "project-budget",
+  "file": "xlsx/files/001-project-budget.xlsx",
+  "preview": "xlsx/previews/001-project-budget.jpg",
+  "group": "finance",
+  "kind": "Бюджет проекта",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "Статьи × 12 месяцев, итоги по строкам и столбцам, резерв 10 % от допущения, план/факт по статьям с отклонением и data bars, график по месяцам",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Допущения",
+   "План по месяцам",
+   "План-факт"
+  ],
+  "formulas": 96,
+  "tables": 2,
+  "charts": 1,
+  "conditional_formats": 3,
+  "validations": 0,
+  "named_ranges": 5,
+  "frozen_sheets": 2,
+  "print_pages": 4,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 2,
+  "slug": "financial-model",
+  "file": "xlsx/files/002-financial-model.xlsx",
+  "preview": "xlsx/previews/002-financial-model.jpg",
+  "group": "finance",
+  "kind": "Финансовая модель",
+  "style": "графитовая шапка, Calibri, строгий",
+  "take": "Модель на 5 лет: допущения с именами, выбор сценария списком (INDEX), выручка → EBITDA → чистая прибыль, денежный поток, NPV и IRR, окупаемость, график",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Допущения",
+   "Расчёт"
+  ],
+  "formulas": 68,
+  "tables": 0,
+  "charts": 1,
+  "conditional_formats": 1,
+  "validations": 1,
+  "named_ranges": 10,
+  "frozen_sheets": 1,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 3,
+  "slug": "plan-fact",
+  "file": "xlsx/files/003-plan-fact.xlsx",
+  "preview": "xlsx/previews/003-plan-fact.jpg",
+  "group": "finance",
+  "kind": "План-факт отчёт",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "План-факт по подразделениям: отклонение в сумме и %, светофор иконками по выполнению, итоги, отдельный столбец комментария, график план против факта",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Ноябрь"
+  ],
+  "formulas": 20,
+  "tables": 1,
+  "charts": 1,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 4,
+  "slug": "cash-calendar",
+  "file": "xlsx/files/004-cash-calendar.xlsx",
+  "preview": "xlsx/previews/004-cash-calendar.jpg",
+  "group": "finance",
+  "kind": "Платёжный календарь",
+  "style": "зелёная шапка, Arial, светлый лист без сетки",
+  "take": "Платёжный календарь на 8 недель: остаток на начало, поступления и платежи по статьям, остаток на конец, подсветка кассового разрыва ниже неснижаемого остатка",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Календарь"
+  ],
+  "formulas": 38,
+  "tables": 0,
+  "charts": 1,
+  "conditional_formats": 1,
+  "validations": 0,
+  "named_ranges": 1,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 5,
+  "slug": "roi-calculator",
+  "file": "xlsx/files/005-roi-calculator.xlsx",
+  "preview": "xlsx/previews/005-roi-calculator.jpg",
+  "group": "finance",
+  "kind": "Расчёт окупаемости (ROI)",
+  "style": "тёмная шапка и оранжевый акцент, Calibri",
+  "take": "Калькулятор инвестиции: вложения и эффекты по годам, ROI, NPV, IRR, срок окупаемости в месяцах, анализ чувствительности NPV к эффекту и ставке (двумерная таблица формул)",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Расчёт"
+  ],
+  "formulas": 36,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 4,
+  "frozen_sheets": 0,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 6,
+  "slug": "unit-economics",
+  "file": "xlsx/files/006-unit-economics.xlsx",
+  "preview": "xlsx/previews/006-unit-economics.jpg",
+  "group": "finance",
+  "kind": "Юнит-экономика",
+  "style": "графитовая шапка, Calibri, строгий",
+  "take": "Юнит-экономика подписки: CAC, ARPU, маржа, отток, LTV, LTV/CAC, срок окупаемости CAC, когорты удержания с тепловой картой",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Юнит",
+   "Когорты"
+  ],
+  "formulas": 5,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 5,
+  "frozen_sheets": 1,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 7,
+  "slug": "sales-pipeline",
+  "file": "xlsx/files/007-sales-pipeline.xlsx",
+  "preview": "xlsx/previews/007-sales-pipeline.jpg",
+  "group": "sales",
+  "kind": "Воронка продаж (CRM)",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "Реестр сделок: этап списком, вероятность по этапу через INDEX/MATCH, взвешенная сумма, просрочка по дате, сводка по этапам на COUNTIFS/SUMIFS и график воронки",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Этапы",
+   "Сделки",
+   "Сводка"
+  ],
+  "formulas": 59,
+  "tables": 1,
+  "charts": 1,
+  "conditional_formats": 2,
+  "validations": 2,
+  "named_ranges": 2,
+  "frozen_sheets": 2,
+  "print_pages": 4,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 8,
+  "slug": "sales-report",
+  "file": "xlsx/files/008-sales-report.xlsx",
+  "preview": "xlsx/previews/008-sales-report.jpg",
+  "group": "sales",
+  "kind": "Отчёт по продажам",
+  "style": "зелёная шапка, Arial, светлый лист без сетки",
+  "take": "Продажи регионы × месяцы: итоги, доля региона, рост к прошлому году, топ-5 товаров через LARGE/INDEX/MATCH, тепловая карта, линейный график",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Регионы",
+   "Товары"
+  ],
+  "formulas": 44,
+  "tables": 2,
+  "charts": 1,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 9,
+  "slug": "price-calculator",
+  "file": "xlsx/files/009-price-calculator.xlsx",
+  "preview": "xlsx/previews/009-price-calculator.jpg",
+  "group": "sales",
+  "kind": "Калькулятор КП / прайс-лист",
+  "style": "тёмная шапка и оранжевый акцент, Calibri",
+  "take": "Прайс-лист и калькулятор КП: позиция выбирается списком, цена подтягивается INDEX/MATCH, скидка по порогу суммы, НДС, лист КП готов к печати на A4",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Прайс",
+   "КП"
+  ],
+  "formulas": 26,
+  "tables": 1,
+  "charts": 0,
+  "conditional_formats": 0,
+  "validations": 1,
+  "named_ranges": 6,
+  "frozen_sheets": 2,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 10,
+  "slug": "invoice",
+  "file": "xlsx/files/010-invoice.xlsx",
+  "preview": "xlsx/previews/010-invoice.jpg",
+  "group": "sales",
+  "kind": "Счёт на оплату",
+  "style": "графитовая шапка, Calibri, строгий",
+  "take": "Печатная форма счёта: реквизиты поставщика и покупателя, банковские реквизиты, таблица позиций с НДС, итог, сумма к оплате, подписи; одна страница A4",
+  "lang": "ru",
+  "sheets": [
+   "Счёт"
+  ],
+  "formulas": 5,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 0,
+  "validations": 0,
+  "named_ranges": 1,
+  "frozen_sheets": 0,
+  "print_pages": 1,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 11,
+  "slug": "gantt-plan",
+  "file": "xlsx/files/011-gantt-plan.xlsx",
+  "preview": "xlsx/previews/011-gantt-plan.jpg",
+  "group": "projects",
+  "kind": "Диаграмма Ганта",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "План проекта: задачи с датами и длительностью, % выполнения, полосы по неделям условным форматированием, выполненная часть темнее, линия отчётной даты, вехи ромбом",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "План"
+  ],
+  "formulas": 28,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 1,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 12,
+  "slug": "task-tracker",
+  "file": "xlsx/files/012-task-tracker.xlsx",
+  "preview": "xlsx/previews/012-task-tracker.jpg",
+  "group": "projects",
+  "kind": "Реестр задач",
+  "style": "зелёная шапка, Arial, светлый лист без сетки",
+  "take": "Трекер задач: умная таблица с фильтрами, статус и приоритет списком, просрочка по дате, цвет статуса, сводка по исполнителям на COUNTIFS",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Задачи",
+   "Сводка"
+  ],
+  "formulas": 33,
+  "tables": 1,
+  "charts": 1,
+  "conditional_formats": 3,
+  "validations": 2,
+  "named_ranges": 0,
+  "frozen_sheets": 2,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 13,
+  "slug": "risk-register",
+  "file": "xlsx/files/013-risk-register.xlsx",
+  "preview": "xlsx/previews/013-risk-register.jpg",
+  "group": "projects",
+  "kind": "Реестр рисков",
+  "style": "тёмная шапка и оранжевый акцент, Calibri",
+  "take": "Риски: вероятность и влияние 1–5 списком, балл = В × В, уровень по порогам, цвет уровня, матрица 5×5 с числом рисков в клетке через COUNTIFS",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Реестр",
+   "Матрица"
+  ],
+  "formulas": 37,
+  "tables": 1,
+  "charts": 0,
+  "conditional_formats": 1,
+  "validations": 2,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 14,
+  "slug": "raci-matrix",
+  "file": "xlsx/files/014-raci-matrix.xlsx",
+  "preview": "xlsx/previews/014-raci-matrix.jpg",
+  "group": "projects",
+  "kind": "Матрица RACI",
+  "style": "графитовая шапка, Calibri, строгий",
+  "take": "RACI: работы × роли, R/A/C/I списком, цвет по букве, проверка «ровно один A на строку» и «есть хотя бы один R» формулами",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "RACI"
+  ],
+  "formulas": 7,
+  "tables": 1,
+  "charts": 0,
+  "conditional_formats": 2,
+  "validations": 1,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 15,
+  "slug": "okr-tracker",
+  "file": "xlsx/files/015-okr-tracker.xlsx",
+  "preview": "xlsx/previews/015-okr-tracker.jpg",
+  "group": "projects",
+  "kind": "OKR / цели и ключевые результаты",
+  "style": "зелёная шапка, Arial, светлый лист без сетки",
+  "take": "OKR на квартал: цели и ключевые результаты со стартом, целью и фактом, прогресс формулой с ограничением 0–100 %, средний прогресс цели, data bars и светофор",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "OKR"
+  ],
+  "formulas": 12,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 16,
+  "slug": "inventory",
+  "file": "xlsx/files/016-inventory.xlsx",
+  "preview": "xlsx/previews/016-inventory.jpg",
+  "group": "ops",
+  "kind": "Складской учёт и дозаказ",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "Остатки: приход, расход, остаток формулой, минимальный запас, дней запаса по среднему расходу, «к заказу» с округлением до упаковки, подсветка дефицита",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Остатки"
+  ],
+  "formulas": 18,
+  "tables": 1,
+  "charts": 0,
+  "conditional_formats": 3,
+  "validations": 0,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 17,
+  "slug": "vendor-scoring",
+  "file": "xlsx/files/017-vendor-scoring.xlsx",
+  "preview": "xlsx/previews/017-vendor-scoring.jpg",
+  "group": "analysis",
+  "kind": "Оценка поставщиков",
+  "style": "графитовая шапка, Calibri, строгий",
+  "take": "Выбор поставщика: критерии с весами (сумма 100 % проверяется), оценки 1–5, взвешенный балл SUMPRODUCT, место через RANK, победитель выделен цветом",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Оценка"
+  ],
+  "formulas": 9,
+  "tables": 0,
+  "charts": 1,
+  "conditional_formats": 3,
+  "validations": 0,
+  "named_ranges": 0,
+  "frozen_sheets": 0,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 18,
+  "slug": "expense-report",
+  "file": "xlsx/files/018-expense-report.xlsx",
+  "preview": "xlsx/previews/018-expense-report.jpg",
+  "group": "finance",
+  "kind": "Авансовый отчёт / командировка",
+  "style": "тёмная шапка и оранжевый акцент, Calibri",
+  "take": "Командировочные расходы: суточные от числа дней, расходы по категориям списком, валюта и курс, итог в сумах, сравнение с авансом: к выдаче или к возврату",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Отчёт"
+  ],
+  "formulas": 11,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 1,
+  "validations": 2,
+  "named_ranges": 2,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 19,
+  "slug": "timesheet",
+  "file": "xlsx/files/019-timesheet.xlsx",
+  "preview": "xlsx/previews/019-timesheet.jpg",
+  "group": "hr",
+  "kind": "Табель учёта рабочего времени",
+  "style": "зелёная шапка, Arial, светлый лист без сетки",
+  "take": "Табель на месяц: дни с выходными серым, коды Я/В/О/Б/К списком, часы по коду через COUNTIF, итоги дней и часов, переработка; печать альбомная на A4",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Декабрь"
+  ],
+  "formulas": 52,
+  "tables": 0,
+  "charts": 0,
+  "conditional_formats": 2,
+  "validations": 1,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 20,
+  "slug": "payroll-fund",
+  "file": "xlsx/files/020-payroll-fund.xlsx",
+  "preview": "xlsx/previews/020-payroll-fund.jpg",
+  "group": "hr",
+  "kind": "Штатное расписание и ФОТ",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "Штатное расписание: подразделения, должности, ставки, оклад, надбавка в %, ФОТ в месяц и год, налоги работодателя из допущения, итоги по подразделениям через SUBTOTAL",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Штат",
+   "По подразделениям"
+  ],
+  "formulas": 37,
+  "tables": 1,
+  "charts": 1,
+  "conditional_formats": 0,
+  "validations": 0,
+  "named_ranges": 1,
+  "frozen_sheets": 2,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 21,
+  "slug": "kpi-dashboard",
+  "file": "xlsx/files/021-kpi-dashboard.xlsx",
+  "preview": "xlsx/previews/021-kpi-dashboard.jpg",
+  "group": "analysis",
+  "kind": "Дашборд KPI",
+  "style": "синяя шапка, Arial, светлый лист без сетки",
+  "take": "Дашборд на одном листе: 4 плитки KPI с формулами от данных, изменение к прошлому месяцу, графики выручки и структуры, таблица по менеджерам с data bars; данные на отдельном листе",
+  "lang": "ru",
+  "sheets": [
+   "Как пользоваться",
+   "Дашборд",
+   "Данные"
+  ],
+  "formulas": 21,
+  "tables": 1,
+  "charts": 2,
+  "conditional_formats": 2,
+  "validations": 0,
+  "named_ranges": 0,
+  "frozen_sheets": 1,
+  "print_pages": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_xlsx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ }
+]
