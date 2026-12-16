@@ -1,0 +1,45 @@
+{
+ "_note": "Заглушка. Заполните своими данными: агент подставит их во все презентации, документы и таблицы. Пустые поля в документах станут [ЗАГЛУШКОЙ].",
+ "company": "ООО «Название компании»",
+ "company_short": "Название",
+ "tagline": "",
+ "colors": {
+  "accent": "1F4FD8",
+  "accent2": "0E8A5F",
+  "ink": "1A1A1A",
+  "muted": "6B7280",
+  "background": "FFFFFF"
+ },
+ "fonts": {
+  "head": "Onest SemiBold",
+  "body": "Onest",
+  "office_safe": "Arial",
+  "_hint": "office_safe — шрифт для Word и Excel, который точно есть у получателя: Arial или Calibri"
+ },
+ "logo": {
+  "file": "",
+  "_hint": "путь к PNG или SVG рядом с этим файлом, например brand/logo.png; пусто — логотип не ставится"
+ },
+ "requisites": {
+  "legal_name": "Общество с ограниченной ответственностью «Название компании»",
+  "inn": "[ИНН]",
+  "address": "[адрес]",
+  "bank": "[банк]",
+  "account": "[расчётный счёт]",
+  "mfo": "[МФО / БИК]",
+  "phone": "[телефон]",
+  "email": "[email]",
+  "site": "[сайт]"
+ },
+ "people": {
+  "director": {"position": "Генеральный директор", "name": "И. О. Фамилия"},
+  "accountant": {"position": "Главный бухгалтер", "name": "И. О. Фамилия"}
+ },
+ "defaults": {
+  "pptx_style": "clean-blue",
+  "docx_style": "business",
+  "xlsx_style": "blue",
+  "currency": "сум",
+  "city": "Ташкент"
+ }
+}
