@@ -228,3 +228,113 @@ def chart_by_category(slide, frame, dur=0.35, trigger="after"):
 
 def ken_burns(slide, picture, scale=1.10, seconds=8):
     t = Timeline(slide); t.add(picture, "grow_shrink", "after", dur=seconds, scale=scale, reverse=True); t.save(); return t
+
+
+# ---------- приёмы второй волны ----------
+def _xml(key, **swap):
+    x = LIB[key]["xml"]
+    for a, b in swap.items(): x = x.replace(a, b)
+    return x
+
+
+def progress_bar(slide, fill, label=None, dur=1.2, trigger="after"):
+    """Заливка полосы растёт слева направо; подпись (если есть) проявляется в конце."""
+    t = Timeline(slide); t.add(fill, "wipe_in", trigger, dur=dur)
+    if label is not None: t.add(label, "fade_in", "after", dur=0.3)
+    t.save(); return t
+
+
+def stagger_grid(slide, tiles, cols=3, effect="zoom_in", step=0.08, dur=0.4, trigger="after"):
+    """Плитки в порядке чтения; задержка = (строка + столбец) × step: волна по диагонали."""
+    t = Timeline(slide)
+    for i, s in enumerate(tiles):
+        r, c = divmod(i, cols)
+        t.add(s, effect, trigger if i == 0 else "with", delay=(r + c) * step, dur=dur)
+    t.save(); return t
+
+
+def build_diagram(slide, nodes, links=(), step=0.25, trigger="after"):
+    """Узел 1, связь 1, узел 2, связь 2…: len(links) = len(nodes) - 1 или 0."""
+    t = Timeline(slide)
+    for i, n in enumerate(nodes):
+        t.add(n, "zoom_in", trigger if i == 0 else "after", dur=step + 0.1)
+        if i < len(links): t.add(links[i], "wipe_in", "after", dur=step)
+    t.save(); return t
+
+
+def callouts(slide, target, items, step=0.25, trigger="after"):
+    t = Timeline(slide); t.add(target, "fade_in", trigger, dur=0.5)
+    for i, c in enumerate(items): t.add(c, "zoom_in", "with", delay=0.5 + i * step, dur=0.35)
+    t.save(); return t
+
+
+def click_reveal(slide, shapes, effect="fade_in", dur=0.4):
+    t = Timeline(slide)
+    for s in shapes: t.add(s, effect, "click", dur=dur)
+    t.save(); return t
+
+
+def checklist(slide, rows, ticks, dur=0.3):
+    """По клику: строка, сразу за ней её галочка."""
+    t = Timeline(slide)
+    for r, k in zip(rows, ticks):
+        t.add(r, "fade_in", "click", dur=dur); t.add(k, "zoom_in", "after", dur=0.25)
+    t.save(); return t
+
+
+def chart_by_series(slide, frame, trigger="after"):
+    """Оси, затем каждый ряд по клику: «прошлый год» → «этот год»."""
+    t = Timeline(slide)
+    t._chart_mode = "series"
+    t.add(frame, "fade_in", trigger, dur=0.4, chart=("gridLegend",))
+    for i in range(len(list(frame.chart.plots[0].series))):
+        t.add(frame, "wipe_in", "click" if i else "after", dur=0.5, chart=("series", i),
+              xml=_xml("wipe_in", **{'presetSubtype="8"': 'presetSubtype="4"', "wipe(left)": "wipe(down)"}))
+    t.save(); return t
+
+
+def stamp(slide, shape, trigger="click"):
+    t = Timeline(slide); t.add(shape, "zoom_in", trigger, dur=0.25); t.add(shape, "teeter", "after", dur=0.4); t.save(); return t
+
+
+def number_pop(slide, value, label=None, trigger="after"):
+    t = Timeline(slide); t.add(value, "zoom_in", trigger, dur=0.5)
+    if label is not None: t.add(label, "fade_in", "with", delay=0.3, dur=0.4)
+    t.add(value, "pulse", "after", dur=0.5); t.save(); return t
+
+
+def agenda_focus(slide, items, current, color=None, trigger="after"):
+    """items: пункты повестки; current: номер текущего с нуля. Остальные гаснут, текущий перекрашивается."""
+    t = Timeline(slide)
+    first = True
+    for i, s in enumerate(items):
+        if i == current: continue
+        t.add(s, "transparency", trigger if first else "with", dur=0.4); first = False
+    if color: t.add(items[current], "font_color", "with", color=color)
+    t.save(); return t
+
+
+def pins_drop(slide, pins, step=0.15, trigger="after"):
+    down = _xml("fly_in", **{'presetSubtype="4"': 'presetSubtype="1"', "1+#ppt_h/2": "0-#ppt_h/2"})
+    t = Timeline(slide)
+    for i, p in enumerate(pins): t.add(p, None, trigger if i == 0 else "with", delay=i * step, dur=0.45, xml=down)
+    t.save(); return t
+
+
+def highlight_row(slide, box, trigger="click"):
+    t = Timeline(slide); t.add(box, "wipe_in", trigger, dur=0.45); t.save(); return t
+
+
+def spotlight(slide, focus, others, scale=1.08, trigger="click"):
+    t = Timeline(slide)
+    for i, s in enumerate(others): t.add(s, "transparency", trigger if i == 0 else "with")
+    t.add(focus, "grow_shrink", "with" if others else trigger, scale=scale, dur=0.5)
+    t.save(); return t
+
+
+def swap(slide, old, new, trigger="click"):
+    t = Timeline(slide); t.add(old, "fade_out", trigger, dur=0.4); t.add(new, "float_in", "with", delay=0.2, dur=0.5); t.save(); return t
+
+
+def loop_pulse(slide, shape):
+    t = Timeline(slide); t.add(shape, "pulse", "after", repeat="indefinite"); t.save(); return t

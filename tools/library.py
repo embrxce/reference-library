@@ -20,6 +20,7 @@ CATALOG = ROOT / "catalog.json"
 TYPES = ROOT / "slide-types.json"
 CATEGORIES = {
     "corporate": "Корпоративные и консалтинг",
+    "light": "Светлые для внешних показов: клиентам, партнёрам, кандидатам",
     "companies": "Доклады технологических компаний",
     "motion": "Анимация и Morph",
     "tech-dark": "Технологичные и тёмные",

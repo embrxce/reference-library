@@ -105,3 +105,15 @@
 | 98 | aws-reference-architectures | conft2k | Apache-2.0 | [ссылка](https://github.com/conft2k/skill-aws-arch-diagram/blob/e41acb45a322ea055e1b90d66bd68b888781891e/docs/examples/reference-architectures.pptx) |  |
 | 99 | dark-layouts-64 | prayush-gupta | MIT | [ссылка](https://github.com/prayush-gupta/ppt-maker/blob/dfaf9a398bcaf69ac6af19c5c0ba474809fab539/layout_templates/presentation_layout_templates.pptx) |  |
 | 100 | remix-icons | Remix-Design | Apache-2.0 | [ссылка](https://github.com/Remix-Design/RemixIcon-Slides/blob/0f23b3bcff4d66fc3eda7629d5b55707ec0f9e74/RemixIcon_v1.1.1.pptx) |  |
+| 101 | company-profile-clean-blue | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 102 | client-proposal-warm-sand | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 103 | case-study-emerald | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 104 | product-saas-coral | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 105 | webinar-lavender | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 106 | partner-program-mono-yellow | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 107 | it-solution-mint | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 108 | investment-memo-ivory-gold | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 109 | client-qbr-sky | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 110 | tender-bid-orange-rail | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 111 | annual-report-swiss-red | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+| 112 | hr-brand-teal | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |

@@ -1360,6 +1360,523 @@
   "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 L 0.11 0 L 0.11 -0.2 L 0.22 -0.2 L 0.22 0.1 L 0.36 0.1 E\" pathEditMode=\"relative\"><p:cBhvr><p:cTn dur=\"3000\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
  },
  {
+  "n": 101,
+  "key": "blinds_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Blinds",
+  "name_ru": "Жалюзи",
+  "business": 1,
+  "use": "Табличный слайд проявляется полосами: только для неформальных показов",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   3,
+   10
+  ],
+  "xml": "<p:par><p:cTn presetID=\"3\" presetClass=\"entr\" presetSubtype=\"10\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"blinds(horizontal)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>",
+  "options": "filter: blinds(horizontal) | blinds(vertical); subtype 10 | 5"
+ },
+ {
+  "n": 102,
+  "key": "box_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Box",
+  "name_ru": "Прямоугольник",
+  "business": 2,
+  "use": "Рамка сходится к центру: фото, экран продукта",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   4,
+   16
+  ],
+  "xml": "<p:par><p:cTn presetID=\"4\" presetClass=\"entr\" presetSubtype=\"16\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"box(in)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>",
+  "options": "filter: box(in) | box(out); subtype 16 | 32"
+ },
+ {
+  "n": 103,
+  "key": "checkerboard_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Checkerboard",
+  "name_ru": "Шахматная доска",
+  "business": 1,
+  "use": "Плитка проявляется клетками: бренд-слайды, коллажи",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   5,
+   10
+  ],
+  "xml": "<p:par><p:cTn presetID=\"5\" presetClass=\"entr\" presetSubtype=\"10\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"checkerboard(across)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>",
+  "options": "filter: checkerboard(across) | checkerboard(down)"
+ },
+ {
+  "n": 104,
+  "key": "diamond_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Diamond",
+  "name_ru": "Ромб",
+  "business": 1,
+  "use": "Раскрытие ромбом из центра",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   8,
+   16
+  ],
+  "xml": "<p:par><p:cTn presetID=\"8\" presetClass=\"entr\" presetSubtype=\"16\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"diamond(in)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 105,
+  "key": "plus_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Plus",
+  "name_ru": "Плюс",
+  "business": 1,
+  "use": "Раскрытие крестом: медицина, «плюс» к выгоде",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   13,
+   16
+  ],
+  "xml": "<p:par><p:cTn presetID=\"13\" presetClass=\"entr\" presetSubtype=\"16\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"plus(in)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 106,
+  "key": "strips_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Strips",
+  "name_ru": "Диагональные полосы",
+  "business": 1,
+  "use": "Появление по диагонали из угла",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   18,
+   12
+  ],
+  "xml": "<p:par><p:cTn presetID=\"18\" presetClass=\"entr\" presetSubtype=\"12\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"strips(downLeft)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>",
+  "options": "filter: strips(downLeft|upLeft|downRight|upRight)"
+ },
+ {
+  "n": 107,
+  "key": "wedge_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Wedge",
+  "name_ru": "Сектор",
+  "business": 2,
+  "use": "Кольцо, циферблат, сектор диаграммы раскрываются по кругу",
+  "dur_ms": 500,
+  "preset": [
+   "entr",
+   20,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"20\" presetClass=\"entr\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"wedge\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 108,
+  "key": "circle_in",
+  "kind": "effect",
+  "group": "Появление",
+  "name_en": "Circle",
+  "name_ru": "Круг",
+  "business": 2,
+  "use": "Фото или аватар раскрывается кругом из центра",
+  "dur_ms": 600,
+  "preset": [
+   "entr",
+   6,
+   32
+  ],
+  "xml": "<p:par><p:cTn presetID=\"6\" presetClass=\"entr\" presetSubtype=\"32\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"visible\"/></p:to></p:set><p:animEffect transition=\"in\" filter=\"circle(out)\"><p:cBhvr><p:cTn dur=\"600\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect></p:childTnLst></p:cTn></p:par>",
+  "options": "filter: circle(in) | circle(out)"
+ },
+ {
+  "n": 109,
+  "key": "disappear",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Disappear",
+  "name_ru": "Исчезновение",
+  "business": 3,
+  "use": "Мгновенно убрать подсказку или выноску по клику",
+  "dur_ms": 1,
+  "preset": [
+   "exit",
+   1,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"1\" presetClass=\"exit\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 110,
+  "key": "dissolve_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Dissolve Out",
+  "name_ru": "Растворение",
+  "business": 1,
+  "use": "Объект рассыпается в точки",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   9,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"9\" presetClass=\"exit\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"dissolve\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 111,
+  "key": "blinds_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Blinds Out",
+  "name_ru": "Жалюзи, выход",
+  "business": 1,
+  "use": "Пара к blinds_in",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   3,
+   10
+  ],
+  "xml": "<p:par><p:cTn presetID=\"3\" presetClass=\"exit\" presetSubtype=\"10\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"blinds(horizontal)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 112,
+  "key": "shape_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Box Out",
+  "name_ru": "Прямоугольник, выход",
+  "business": 2,
+  "use": "Рамка схлопывается к центру",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   4,
+   16
+  ],
+  "xml": "<p:par><p:cTn presetID=\"4\" presetClass=\"exit\" presetSubtype=\"16\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"box(in)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 113,
+  "key": "circle_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Circle Out",
+  "name_ru": "Круг, выход",
+  "business": 2,
+  "use": "Круг схлопывается: закрыть фото перед следующим",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   6,
+   16
+  ],
+  "xml": "<p:par><p:cTn presetID=\"6\" presetClass=\"exit\" presetSubtype=\"16\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"circle(in)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 114,
+  "key": "wheel_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Wheel Out",
+  "name_ru": "Колесо, выход",
+  "business": 2,
+  "use": "Кольцо прогресса уходит по кругу",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   21,
+   1
+  ],
+  "xml": "<p:par><p:cTn presetID=\"21\" presetClass=\"exit\" presetSubtype=\"1\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"wheel(1)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 115,
+  "key": "split_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Split Out",
+  "name_ru": "Сходящиеся створки",
+  "business": 2,
+  "use": "Карточка уходит, сходясь к центру",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   16,
+   21
+  ],
+  "xml": "<p:par><p:cTn presetID=\"16\" presetClass=\"exit\" presetSubtype=\"21\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"barn(inVertical)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 116,
+  "key": "random_bars_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Random Bars Out",
+  "name_ru": "Случайные полосы, выход",
+  "business": 1,
+  "use": "Пара к random_bars_in",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   14,
+   10
+  ],
+  "xml": "<p:par><p:cTn presetID=\"14\" presetClass=\"exit\" presetSubtype=\"10\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"randombar(horizontal)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 117,
+  "key": "checkerboard_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Checkerboard Out",
+  "name_ru": "Шахматная доска, выход",
+  "business": 1,
+  "use": "Пара к checkerboard_in",
+  "dur_ms": 500,
+  "preset": [
+   "exit",
+   5,
+   10
+  ],
+  "xml": "<p:par><p:cTn presetID=\"5\" presetClass=\"exit\" presetSubtype=\"10\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"checkerboard(across)\"><p:cBhvr><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"499\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 118,
+  "key": "float_out",
+  "kind": "effect",
+  "group": "Исчезновение",
+  "name_en": "Float Out",
+  "name_ru": "Уплывание",
+  "business": 3,
+  "use": "Карточка мягко уходит вверх: освободить место следующей",
+  "dur_ms": 1000,
+  "preset": [
+   "exit",
+   42,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"42\" presetClass=\"exit\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animEffect transition=\"out\" filter=\"fade\"><p:cBhvr><p:cTn dur=\"1000\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl></p:cBhvr></p:animEffect><p:anim calcmode=\"lin\" valueType=\"num\"><p:cBhvr><p:cTn dur=\"1000\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr><p:tavLst><p:tav tm=\"0\"><p:val><p:strVal val=\"ppt_y\"/></p:val></p:tav><p:tav tm=\"100000\"><p:val><p:strVal val=\"ppt_y-.1\"/></p:val></p:tav></p:tavLst></p:anim><p:set><p:cBhvr><p:cTn dur=\"1\" fill=\"hold\"><p:stCondLst><p:cond delay=\"999\"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"hidden\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 119,
+  "key": "font_color",
+  "kind": "effect",
+  "group": "Выделение",
+  "name_en": "Font Color",
+  "name_ru": "Цвет текста",
+  "business": 3,
+  "use": "Перекрасить слово или цифру в акцент, когда о ней говорите",
+  "dur_ms": 500,
+  "preset": [
+   "emph",
+   3,
+   2
+  ],
+  "xml": "<p:par><p:cTn presetID=\"3\" presetClass=\"emph\" presetSubtype=\"2\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animClr clrSpc=\"hsl\" dir=\"cw\"><p:cBhvr override=\"childStyle\"><p:cTn dur=\"500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.color</p:attrName></p:attrNameLst></p:cBhvr><p:to><a:srgbClr val=\"C00000\"/></p:to></p:animClr></p:childTnLst></p:cTn></p:par>",
+  "options": "color=\"HEX\" в Timeline.add"
+ },
+ {
+  "n": 120,
+  "key": "line_color",
+  "kind": "effect",
+  "group": "Выделение",
+  "name_en": "Line Color",
+  "name_ru": "Цвет линии",
+  "business": 3,
+  "use": "Подсветить контур карточки или линию маршрута",
+  "dur_ms": 500,
+  "preset": [
+   "emph",
+   7,
+   2
+  ],
+  "xml": "<p:par><p:cTn presetID=\"7\" presetClass=\"emph\" presetSubtype=\"2\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animClr clrSpc=\"rgb\" dir=\"cw\"><p:cBhvr><p:cTn dur=\"500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>stroke.color</p:attrName></p:attrNameLst></p:cBhvr><p:to><a:srgbClr val=\"C00000\"/></p:to></p:animClr><p:set><p:cBhvr><p:cTn dur=\"500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>stroke.on</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"true\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>",
+  "options": "color=\"HEX\" в Timeline.add"
+ },
+ {
+  "n": 121,
+  "key": "underline",
+  "kind": "effect",
+  "group": "Выделение",
+  "name_en": "Underline",
+  "name_ru": "Подчёркивание",
+  "business": 2,
+  "use": "Подчеркнуть ключевую фразу в абзаце",
+  "dur_ms": 1,
+  "preset": [
+   "emph",
+   18,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"18\" presetClass=\"emph\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr override=\"childStyle\"><p:cTn dur=\"indefinite\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.textDecorationUnderline</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"true\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 122,
+  "key": "bold_reveal",
+  "kind": "effect",
+  "group": "Выделение",
+  "name_en": "Bold Reveal",
+  "name_ru": "Полужирный",
+  "business": 2,
+  "use": "Сделать пункт списка полужирным, когда до него дошли",
+  "dur_ms": 1,
+  "preset": [
+   "emph",
+   15,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"15\" presetClass=\"emph\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr override=\"childStyle\"><p:cTn dur=\"indefinite\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.fontWeight</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val=\"bold\"/></p:to></p:set></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 123,
+  "key": "blink",
+  "kind": "effect",
+  "group": "Выделение",
+  "name_en": "Blink",
+  "name_ru": "Мигание",
+  "business": 1,
+  "use": "Короткое мигание: индикатор, статус «онлайн»",
+  "dur_ms": 500,
+  "preset": [
+   "emph",
+   35,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"35\" presetClass=\"emph\" presetSubtype=\"0\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:anim calcmode=\"discrete\" valueType=\"str\"><p:cBhvr override=\"childStyle\"><p:cTn dur=\"500\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:tavLst><p:tav tm=\"0\"><p:val><p:strVal val=\"hidden\"/></p:val></p:tav><p:tav tm=\"50000\"><p:val><p:strVal val=\"visible\"/></p:val></p:tav></p:tavLst></p:anim></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 124,
+  "key": "path_down",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Lines: Down",
+  "name_ru": "Линия вниз",
+  "business": 3,
+  "use": "Опустить карточку на место в колонке",
+  "dur_ms": 1500,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 L 0 0.25 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"1500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 125,
+  "key": "path_left",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Lines: Left",
+  "name_ru": "Линия влево",
+  "business": 3,
+  "use": "Вернуть объект к началу шкалы",
+  "dur_ms": 1500,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 L -0.25 0 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"1500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 126,
+  "key": "path_diagonal",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Diagonal Down Right",
+  "name_ru": "Диагональ вниз вправо",
+  "business": 2,
+  "use": "Перенос из одного квадранта матрицы в другой",
+  "dur_ms": 1500,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 L 0.25 0.33 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"1500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 127,
+  "key": "path_zigzag",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Zigzag",
+  "name_ru": "Зигзаг",
+  "business": 1,
+  "use": "Непрямой путь: «так было раньше»",
+  "dur_ms": 2000,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 L 0.06 0.08 L 0.12 0 L 0.18 0.08 L 0.24 0 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"2000\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 128,
+  "key": "path_wave",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Sine Wave",
+  "name_ru": "Волна",
+  "business": 1,
+  "use": "Мягкое движение по волне: звук, сигнал",
+  "dur_ms": 2000,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 C 0.04 -0.08 0.08 -0.08 0.12 0 C 0.16 0.08 0.2 0.08 0.24 0 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"2000\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 129,
+  "key": "path_bounce",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Bounce Right",
+  "name_ru": "Прыжки вправо",
+  "business": 1,
+  "use": "Шарик скачет по шагам шкалы",
+  "dur_ms": 2000,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 C 0.03 -0.15 0.07 -0.15 0.1 0 C 0.12 -0.08 0.16 -0.08 0.18 0 C 0.19 -0.03 0.23 -0.03 0.24 0 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"2000\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
+  "n": 130,
+  "key": "path_loop",
+  "kind": "effect",
+  "group": "Путь перемещения",
+  "name_en": "Loop de Loop",
+  "name_ru": "Петля",
+  "business": 1,
+  "use": "Петля и выход вправо: «пошли на второй круг»",
+  "dur_ms": 2500,
+  "preset": [
+   "path",
+   0,
+   0
+  ],
+  "xml": "<p:par><p:cTn presetID=\"0\" presetClass=\"path\" presetSubtype=\"0\" accel=\"50000\" decel=\"50000\" fill=\"hold\" nodeType=\"NODETYPE\"><p:stCondLst><p:cond delay=\"0\"/></p:stCondLst><p:childTnLst><p:animMotion origin=\"layout\" path=\"M 0 0 C 0.1 0 0.15 -0.15 0.08 -0.18 C 0 -0.2 -0.02 -0.05 0.1 0 L 0.25 0 E\" pathEditMode=\"relative\" ptsTypes=\"\"><p:cBhvr><p:cTn dur=\"2500\" fill=\"hold\"/><p:tgtEl><p:spTgt spid=\"SPID\"/></p:tgtEl><p:attrNameLst><p:attrName>ppt_x</p:attrName><p:attrName>ppt_y</p:attrName></p:attrNameLst></p:cBhvr></p:animMotion></p:childTnLst></p:cTn></p:par>"
+ },
+ {
   "n": 89,
   "key": "cascade",
   "kind": "recipe",
@@ -1434,7 +1951,7 @@
   "name_ru": "Фокус на одном",
   "business": 3,
   "use": "Остальные варианты гаснут, выбранный увеличивается",
-  "how": "transparency на остальные + grow_shrink на выбранный, trigger=\"with\""
+  "how": "motion.spotlight(slide, focus, others) — или вручную: transparency на остальные + grow_shrink на выбранный, trigger=\"with\""
  },
  {
   "n": 96,
@@ -1445,7 +1962,7 @@
   "name_ru": "Подмена А на Б",
   "business": 3,
   "use": "Старая карточка уходит, новая встаёт на её место",
-  "how": "fade_out на A + float_in на B, trigger=\"with\""
+  "how": "motion.swap(slide, old, new) — или вручную: fade_out на A + float_in на B, trigger=\"with\""
  },
  {
   "n": 97,
@@ -1456,7 +1973,7 @@
   "name_ru": "Живая кнопка",
   "business": 2,
   "use": "Мягкая пульсация, пока открыт слайд",
-  "how": "timeline.add(shape, \"pulse\", \"after\", repeat=\"indefinite\")"
+  "how": "motion.loop_pulse(slide, shape) — или timeline.add(shape, \"pulse\", \"after\", repeat=\"indefinite\")"
  },
  {
   "n": 98,
@@ -1490,5 +2007,137 @@
   "business": 3,
   "use": "Барабан с цифрами едет до нужного значения",
   "how": "Два слайда: столбик цифр !!digit за маской в цвет фона, на втором он сдвинут, переход morph"
+ },
+ {
+  "n": 131,
+  "key": "progress_bar",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Progress bar fill",
+  "name_ru": "Полоса прогресса",
+  "business": 3,
+  "use": "Заливка полосы растёт слева направо до нужной доли, подпись появляется в конце",
+  "how": "motion.progress_bar(slide, fill_shape, label=label_box)"
+ },
+ {
+  "n": 132,
+  "key": "stagger_grid",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Grid wave",
+  "name_ru": "Волна по сетке",
+  "business": 3,
+  "use": "Плитки 3×3 появляются диагональной волной от левого верхнего угла",
+  "how": "motion.stagger_grid(slide, tiles, cols=3)"
+ },
+ {
+  "n": 133,
+  "key": "build_diagram",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Diagram build",
+  "name_ru": "Схема собирается",
+  "business": 3,
+  "use": "Узел, стрелка, следующий узел: схема строится в порядке рассказа",
+  "how": "motion.build_diagram(slide, nodes, links)"
+ },
+ {
+  "n": 134,
+  "key": "callouts",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Callouts after object",
+  "name_ru": "Выноски вокруг объекта",
+  "business": 3,
+  "use": "Сначала объект, затем выноски по одной с шагом 0,25 с",
+  "how": "motion.callouts(slide, target, [c1, c2, c3])"
+ },
+ {
+  "n": 135,
+  "key": "click_reveal",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Reveal on click",
+  "name_ru": "По клику по одному",
+  "business": 3,
+  "use": "Каждый блок по клику: вы держите темп обсуждения",
+  "how": "motion.click_reveal(slide, shapes, \"fade_in\")"
+ },
+ {
+  "n": 136,
+  "key": "checklist",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Checklist ticks",
+  "name_ru": "Галочки по списку",
+  "business": 3,
+  "use": "Строка, затем её галочка; по клику на каждую строку",
+  "how": "motion.checklist(slide, rows, ticks)"
+ },
+ {
+  "n": 137,
+  "key": "chart_by_series",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Chart by series",
+  "name_ru": "График по рядам",
+  "business": 3,
+  "use": "Сначала прошлый год, по клику текущий: сравнение в два шага",
+  "how": "motion.chart_by_series(slide, graphic_frame)"
+ },
+ {
+  "n": 138,
+  "key": "stamp",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Approval stamp",
+  "name_ru": "Штамп «Согласовано»",
+  "business": 2,
+  "use": "Штамп резко появляется и чуть покачивается: решение принято",
+  "how": "motion.stamp(slide, stamp_shape)"
+ },
+ {
+  "n": 139,
+  "key": "number_pop",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "KPI pop",
+  "name_ru": "Главная цифра",
+  "business": 3,
+  "use": "Цифра увеличивается из точки, подпись проявляется, цифра один раз пульсирует",
+  "how": "motion.number_pop(slide, value_box, label_box)"
+ },
+ {
+  "n": 140,
+  "key": "agenda_focus",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Agenda focus",
+  "name_ru": "Текущий пункт повестки",
+  "business": 3,
+  "use": "Все пункты гаснут до 25 %, текущий остаётся ярким и перекрашивается в акцент",
+  "how": "motion.agenda_focus(slide, items, current=2, color=\"1F4FFF\")"
+ },
+ {
+  "n": 141,
+  "key": "pins_drop",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Map pins drop",
+  "name_ru": "Метки на карту",
+  "business": 2,
+  "use": "Метки городов падают сверху одна за другой",
+  "how": "motion.pins_drop(slide, pins)"
+ },
+ {
+  "n": 142,
+  "key": "highlight_row",
+  "kind": "recipe",
+  "group": "Готовый приём",
+  "name_en": "Table row highlight",
+  "name_ru": "Подсветка строки таблицы",
+  "business": 3,
+  "use": "Полупрозрачная плашка поверх строки вытягивается слева по клику",
+  "how": "motion.highlight_row(slide, highlight_box)"
  }
 ]

@@ -4367,5 +4367,560 @@
    "license": "Apache-2.0"
   },
   "added": "2026-12-15"
+ },
+ {
+  "n": 101,
+  "slug": "company-profile-clean-blue",
+  "file": "decks/101-company-profile-clean-blue.pptx",
+  "preview": "previews/101-company-profile-clean-blue.jpg",
+  "category": "light",
+  "style": "Белый, синий акцент, Inter; тонкая планка над заголовком",
+  "take": "О компании: цифры, 6 направлений, процесс в 5 шагов, кейс с плашками результата, команда, логотипы, контакты",
+  "lang": "ru",
+  "slides": 11,
+  "ratio": "16:9",
+  "size_mb": 0.06,
+  "animated_slides": 8,
+  "transition_slides": 11,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "zoom_in",
+   "fade_in",
+   "wipe_in",
+   "float_in"
+  ],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Inter",
+   "Inter SemiBold"
+  ],
+  "palette": [
+   "#6B7280",
+   "#111827",
+   "#1F4FFF",
+   "#F3F5F9",
+   "#D9DEE7",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 102,
+  "slug": "client-proposal-warm-sand",
+  "file": "decks/102-client-proposal-warm-sand.pptx",
+  "preview": "previews/102-client-proposal-warm-sand.jpg",
+  "category": "light",
+  "style": "Тёплый песок, терракота, засечки Source Serif; дуги",
+  "take": "КП: «как поняли задачу», зоны ответственности, три пакета с рекомендуемым, таблица отличий, ближайшие даты",
+  "lang": "ru",
+  "slides": 9,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 4,
+  "transition_slides": 9,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "zoom_in",
+   "wipe_in",
+   "float_in"
+  ],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Source Sans 3",
+   "Source Serif 4 SemiBold"
+  ],
+  "palette": [
+   "#2B2522",
+   "#7A6E66",
+   "#C2562F",
+   "#E3D8CB",
+   "#F7F2EA",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 103,
+  "slug": "case-study-emerald",
+  "file": "decks/103-case-study-emerald.pptx",
+  "preview": "previews/103-case-study-emerald.jpg",
+  "category": "light",
+  "style": "Светло-серый, изумруд, Onest; скруглённые карточки",
+  "take": "Кейс клиента: клиент, три проблемы, внедрение по шагам, график до/после, итоги цифрами, цитата",
+  "lang": "ru",
+  "slides": 9,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 5,
+  "transition_slides": 9,
+  "transitions": [
+   "push",
+   "fade"
+  ],
+  "effects": [
+   "wipe_in",
+   "zoom_in",
+   "fade_in",
+   "float_in"
+  ],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Onest",
+   "Onest SemiBold"
+  ],
+  "palette": [
+   "#5E6E66",
+   "#10231B",
+   "#0E8A5F",
+   "#FFFFFF",
+   "#F3F6F4",
+   "#E4EBE7"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 104,
+  "slug": "product-saas-coral",
+  "file": "decks/104-product-saas-coral.pptx",
+  "preview": "previews/104-product-saas-coral.jpg",
+  "category": "light",
+  "style": "Белый, коралл, Montserrat ExtraBold; диагональный срез",
+  "take": "Продукт: боль одной цифрой, роли, экономия графиком, мы против таблиц, тарифы, пробный период",
+  "lang": "ru",
+  "slides": 9,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 4,
+  "transition_slides": 9,
+  "transitions": [
+   "push",
+   "fade"
+  ],
+  "effects": [
+   "float_in",
+   "wipe_in",
+   "zoom_in",
+   "fade_in"
+  ],
+  "charts": 1,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Inter",
+   "Montserrat ExtraBold"
+  ],
+  "palette": [
+   "#1D1D1F",
+   "#6E6E73",
+   "#FFFFFF",
+   "#FF5A4E",
+   "#E5E2DF",
+   "#F6F4F2"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 105,
+  "slug": "webinar-lavender",
+  "file": "decks/105-webinar-lavender.pptx",
+  "preview": "previews/105-webinar-lavender.jpg",
+  "category": "light",
+  "style": "Лавандовый фон, индиго, Mulish; мягкие круги",
+  "take": "Вебинар: план с минутами, где теряется время, 6 приёмов, календарь шагов, матрица 2×2, финал с материалами",
+  "lang": "ru",
+  "slides": 8,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 5,
+  "transition_slides": 8,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "zoom_in",
+   "float_in",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Mulish"
+  ],
+  "palette": [
+   "#6B6790",
+   "#1E1B3A",
+   "#4B3FE0",
+   "#FFFFFF",
+   "#D4D0F9",
+   "#BAB5F4"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 106,
+  "slug": "partner-program-mono-yellow",
+  "file": "decks/106-partner-program-mono-yellow.pptx",
+  "preview": "previews/106-partner-program-mono-yellow.jpg",
+  "category": "light",
+  "style": "Белый, чёрный и жёлтый, Unbounded; брусок слева",
+  "take": "Партнёрская программа: уровни, таблица условий с выделенным столбцом, шаги входа, пауза «×3»",
+  "lang": "ru",
+  "slides": 7,
+  "ratio": "16:9",
+  "size_mb": 0.04,
+  "animated_slides": 4,
+  "transition_slides": 7,
+  "transitions": [
+   "push",
+   "fade"
+  ],
+  "effects": [
+   "zoom_in",
+   "fade_in",
+   "float_in",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Onest",
+   "Unbounded"
+  ],
+  "palette": [
+   "#0B0B0B",
+   "#6A6A66",
+   "#DDDDD8",
+   "#FFFFFF",
+   "#FFD60A",
+   "#FFF9DD"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 107,
+  "slug": "it-solution-mint",
+  "file": "decks/107-it-solution-mint.pptx",
+  "preview": "previews/107-it-solution-mint.jpg",
+  "category": "light",
+  "style": "Белый, мята, IBM Plex; сетка точек",
+  "take": "ИТ-решение клиенту: как есть, 4 слоя, требования до/после, волны переноса, TCO линиями, риски 2×2",
+  "lang": "ru",
+  "slides": 8,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 4,
+  "transition_slides": 8,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "wipe_in",
+   "float_in",
+   "zoom_in"
+  ],
+  "charts": 1,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "IBM Plex Sans",
+   "IBM Plex Sans SemiBold",
+   "IBM Plex Mono"
+  ],
+  "palette": [
+   "#D6E3E1",
+   "#00A88F",
+   "#1B2524",
+   "#5F6B6A",
+   "#FFFFFF",
+   "#F2F7F6"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 108,
+  "slug": "investment-memo-ivory-gold",
+  "file": "decks/108-investment-memo-ivory-gold.pptx",
+  "preview": "previews/108-investment-memo-ivory-gold.jpg",
+  "category": "light",
+  "style": "Слоновая кость, тёмно-зелёный, золото, Cormorant; тонкая рамка",
+  "take": "Меморандум: фонд в цифрах, стратегия с фото, рост дохода, портфель таблицей, путь фонда, цитата",
+  "lang": "ru",
+  "slides": 8,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 3,
+  "transition_slides": 8,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "wipe_in",
+   "zoom_in"
+  ],
+  "charts": 1,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Mulish",
+   "Cormorant Garamond SemiBold"
+  ],
+  "palette": [
+   "#1E3B2F",
+   "#6F7A70",
+   "#E4DCC8",
+   "#FBF8F1",
+   "#A8834B",
+   "#ECE6D6"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 109,
+  "slug": "client-qbr-sky",
+  "file": "decks/109-client-qbr-sky.pptx",
+  "preview": "previews/109-client-qbr-sky.jpg",
+  "category": "light",
+  "style": "Белый, небесно-синий, Onest; градиентная полоса сверху",
+  "take": "Квартальный отчёт клиенту: 4 KPI, год к году, тренд срока, доли кольцом, сделано, проблемы и план",
+  "lang": "ru",
+  "slides": 8,
+  "ratio": "16:9",
+  "size_mb": 0.07,
+  "animated_slides": 5,
+  "transition_slides": 8,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "wipe_in",
+   "zoom_in",
+   "float_in",
+   "fade_in"
+  ],
+  "charts": 3,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Onest",
+   "Onest SemiBold"
+  ],
+  "palette": [
+   "#5B6B80",
+   "#0F1E33",
+   "#1C8EF9",
+   "#EEF6FF",
+   "#BBDDFD",
+   "#FFFFFF"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 110,
+  "slug": "tender-bid-orange-rail",
+  "file": "decks/110-tender-bid-orange-rail.pptx",
+  "preview": "previews/110-tender-bid-orange-rail.jpg",
+  "category": "light",
+  "style": "Белый, оранжевый рельс слева с названием раздела, Oswald",
+  "take": "Конкурсная заявка: разделы-паузы, требования ТЗ, график 5 этапов, опыт таблицей, специалисты",
+  "lang": "ru",
+  "slides": 9,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 4,
+  "transition_slides": 9,
+  "transitions": [
+   "push",
+   "fade"
+  ],
+  "effects": [
+   "zoom_in",
+   "fade_in",
+   "float_in",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 1,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Onest",
+   "Oswald"
+  ],
+  "palette": [
+   "#1F2430",
+   "#667085",
+   "#FFFFFF",
+   "#F26B1D",
+   "#DDE1E7",
+   "#F5F6F8"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 111,
+  "slug": "annual-report-swiss-red",
+  "file": "decks/111-annual-report-swiss-red.pptx",
+  "preview": "previews/111-annual-report-swiss-red.jpg",
+  "category": "light",
+  "style": "Светло-серый, чёрная линейка, красный, Inter; номер слайда сверху",
+  "take": "Публичный годовой отчёт: год в цифрах, выручка по направлениям, события года, пауза, приоритеты",
+  "lang": "ru",
+  "slides": 7,
+  "ratio": "16:9",
+  "size_mb": 0.05,
+  "animated_slides": 5,
+  "transition_slides": 7,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "fade_in",
+   "zoom_in",
+   "wipe_in",
+   "float_in"
+  ],
+  "charts": 1,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Inter",
+   "Inter SemiBold"
+  ],
+  "palette": [
+   "#111111",
+   "#5C5C5C",
+   "#E30613",
+   "#CFCFCB",
+   "#FFFFFF",
+   "#DADAD7"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 112,
+  "slug": "hr-brand-teal",
+  "file": "decks/112-hr-brand-teal.pptx",
+  "preview": "previews/112-hr-brand-teal.jpg",
+  "category": "light",
+  "style": "Белый, бирюза, Onest; пятно в углу",
+  "take": "HR-бренд: кто мы, что предлагаем, путь кандидата, цитата сотрудника, открытые команды",
+  "lang": "ru",
+  "slides": 7,
+  "ratio": "16:9",
+  "size_mb": 0.04,
+  "animated_slides": 4,
+  "transition_slides": 7,
+  "transitions": [
+   "fade"
+  ],
+  "effects": [
+   "zoom_in",
+   "float_in",
+   "fade_in",
+   "wipe_in"
+  ],
+  "charts": 0,
+  "tables": 0,
+  "videos": 0,
+  "models_3d": 0,
+  "fonts": [
+   "Onest",
+   "Onest SemiBold"
+  ],
+  "palette": [
+   "#5E7275",
+   "#13282B",
+   "#0F9D9A",
+   "#FFFFFF",
+   "#EFF8F8",
+   "#DCEBEB"
+  ],
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_light_decks.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
  }
 ]
