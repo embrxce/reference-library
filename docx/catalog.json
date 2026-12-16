@@ -1,0 +1,820 @@
+[
+ {
+  "n": 1,
+  "slug": "work-report-monthly",
+  "file": "docx/files/001-work-report-monthly.docx",
+  "preview": "docx/previews/001-work-report-monthly.jpg",
+  "group": "reports",
+  "kind": "Отчёт о работе",
+  "style": "Деловой: Arial 11, синий акцент, KPI-строка, плашки",
+  "take": "Отчёт отдела за месяц: KPI-строка, таблица план/факт, сделано, проблемы и решения, план; колонтитул «стр. N из M»",
+  "lang": "ru",
+  "pages": 2,
+  "words": 303,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 11.0,
+  "headings": 4,
+  "tables": 5,
+  "images": 1,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 2,
+  "slug": "analytical-report",
+  "file": "docx/files/002-analytical-report.docx",
+  "preview": "docx/previews/002-analytical-report.jpg",
+  "group": "reports",
+  "kind": "Аналитический отчёт",
+  "style": "Консалтинг: Cambria в заголовках, Calibri, тёмно-синий",
+  "take": "Исследование: титул, оглавление-поле, резюме для руководителя, главы с рисунками и таблицами, выводы, приложение",
+  "lang": "ru",
+  "pages": 4,
+  "words": 355,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   22,
+   18,
+   22,
+   22
+  ],
+  "fonts": [
+   "Cambria",
+   "Calibri"
+  ],
+  "body_pt": 11.0,
+  "headings": 7,
+  "tables": 3,
+  "images": 2,
+  "toc": true,
+  "page_numbers": true,
+  "captions": 3,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 3,
+  "slug": "project-status-report",
+  "file": "docx/files/003-project-status-report.docx",
+  "preview": "docx/previews/003-project-status-report.jpg",
+  "group": "projects",
+  "kind": "Статус-отчёт проекта",
+  "style": "Деловой: Arial 11, синий акцент, KPI-строка, плашки",
+  "take": "Еженедельный статус: светофор по потокам работ, вехи план/прогноз, риски и решения, что нужно от руководства",
+  "lang": "ru",
+  "pages": 1,
+  "words": 185,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 11.0,
+  "headings": 3,
+  "tables": 5,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 4,
+  "slug": "internal-memo",
+  "file": "docx/files/004-internal-memo.docx",
+  "preview": "docx/previews/004-internal-memo.jpg",
+  "group": "orgadmin",
+  "kind": "Служебная записка",
+  "style": "ГОСТ Р 7.0.97: Times New Roman 12–14, поля 20/10/20/30, абзац 1,25 см",
+  "take": "Служебная записка по ГОСТ Р 7.0.97: адресат справа, вид документа, дата и номер, заголовок к тексту, обоснование, просьба, подпись",
+  "lang": "ru",
+  "pages": 1,
+  "words": 130,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   10,
+   20,
+   30
+  ],
+  "fonts": [
+   "Times New Roman"
+  ],
+  "body_pt": 14.0,
+  "headings": 0,
+  "tables": 1,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 5,
+  "slug": "order",
+  "file": "docx/files/005-order.docx",
+  "preview": "docx/previews/005-order.jpg",
+  "group": "orgadmin",
+  "kind": "Приказ",
+  "style": "ГОСТ Р 7.0.97: Times New Roman 12–14, поля 20/10/20/30, абзац 1,25 см",
+  "take": "Приказ по основной деятельности: наименование организации, вид, дата, номер, место, заголовок «О…», преамбула, ПРИКАЗЫВАЮ, пункты, контроль, подпись, ознакомление",
+  "lang": "ru",
+  "pages": 1,
+  "words": 126,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   10,
+   20,
+   30
+  ],
+  "fonts": [
+   "Times New Roman"
+  ],
+  "body_pt": 14.0,
+  "headings": 0,
+  "tables": 3,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 6,
+  "slug": "meeting-minutes",
+  "file": "docx/files/006-meeting-minutes.docx",
+  "preview": "docx/previews/006-meeting-minutes.jpg",
+  "group": "orgadmin",
+  "kind": "Протокол совещания",
+  "style": "Деловой: Arial 11, синий акцент, KPI-строка, плашки",
+  "take": "Протокол: дата, председатель, присутствовали, повестка, по каждому вопросу «слушали / решили», таблица поручений с ответственными и сроками",
+  "lang": "ru",
+  "pages": 1,
+  "words": 194,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 11.0,
+  "headings": 5,
+  "tables": 3,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 7,
+  "slug": "business-letter",
+  "file": "docx/files/007-business-letter.docx",
+  "preview": "docx/previews/007-business-letter.jpg",
+  "group": "clients",
+  "kind": "Деловое письмо на бланке",
+  "style": "Для клиента: Calibri, терракотовый акцент, тёплая заливка",
+  "take": "Письмо на бланке: шапка с реквизитами, исх. номер и дата, адресат справа, обращение, три абзаца, приложение, подпись, исполнитель",
+  "lang": "ru",
+  "pages": 1,
+  "words": 129,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   18,
+   20,
+   20
+  ],
+  "fonts": [
+   "Calibri"
+  ],
+  "body_pt": 11.0,
+  "headings": 0,
+  "tables": 2,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 8,
+  "slug": "commercial-proposal",
+  "file": "docx/files/008-commercial-proposal.docx",
+  "preview": "docx/previews/008-commercial-proposal.jpg",
+  "group": "clients",
+  "kind": "Коммерческое предложение",
+  "style": "Для клиента: Calibri, терракотовый акцент, тёплая заливка",
+  "take": "КП на 3–4 страницы: понимание задачи, решение, этапы со сроками, три пакета с рекомендуемым столбцом, условия оплаты, почему мы, контакты",
+  "lang": "ru",
+  "pages": 2,
+  "words": 230,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   18,
+   20,
+   20
+  ],
+  "fonts": [
+   "Calibri"
+  ],
+  "body_pt": 11.0,
+  "headings": 5,
+  "tables": 4,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 9,
+  "slug": "technical-specification",
+  "file": "docx/files/009-technical-specification.docx",
+  "preview": "docx/previews/009-technical-specification.jpg",
+  "group": "projects",
+  "kind": "Техническое задание",
+  "style": "Технический: Arial 10,5, изумрудный акцент, блоки кода",
+  "take": "ТЗ на разработку: общие сведения, цели, требования функциональные (таблица с ID и приоритетом) и нефункциональные, интеграции, приёмка, этапы, лист согласования",
+  "lang": "ru",
+  "pages": 2,
+  "words": 280,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 10.5,
+  "headings": 7,
+  "tables": 7,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 10,
+  "slug": "regulation",
+  "file": "docx/files/010-regulation.docx",
+  "preview": "docx/previews/010-regulation.jpg",
+  "group": "projects",
+  "kind": "Регламент процесса",
+  "style": "Технический: Arial 10,5, изумрудный акцент, блоки кода",
+  "take": "Регламент: гриф утверждения, назначение и область, термины таблицей, роли, процесс по шагам с ответственными и сроками, контроль, лист ознакомления",
+  "lang": "ru",
+  "pages": 2,
+  "words": 199,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 10.5,
+  "headings": 6,
+  "tables": 6,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 11,
+  "slug": "project-charter",
+  "file": "docx/files/011-project-charter.docx",
+  "preview": "docx/previews/011-project-charter.jpg",
+  "group": "projects",
+  "kind": "Устав проекта",
+  "style": "Консалтинг: Cambria в заголовках, Calibri, тёмно-синий",
+  "take": "Устав: цель SMART, границы (входит / не входит), результаты, вехи, бюджет, команда и роли, риски, критерии успеха, подписи спонсора",
+  "lang": "ru",
+  "pages": 2,
+  "words": 179,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   22,
+   18,
+   22,
+   22
+  ],
+  "fonts": [
+   "Cambria",
+   "Calibri"
+  ],
+  "body_pt": 11.0,
+  "headings": 6,
+  "tables": 6,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 12,
+  "slug": "one-pager",
+  "file": "docx/files/012-one-pager.docx",
+  "preview": "docx/previews/012-one-pager.jpg",
+  "group": "reports",
+  "kind": "Резюме проекта на одной странице",
+  "style": "Деловой: Arial 11, синий акцент, KPI-строка, плашки",
+  "take": "One-pager: проблема, решение, эффект в цифрах, стоимость и сроки, что просим — всё на одном листе A4",
+  "lang": "ru",
+  "pages": 1,
+  "words": 140,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 11.0,
+  "headings": 4,
+  "tables": 3,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 13,
+  "slug": "act-of-work",
+  "file": "docx/files/013-act-of-work.docx",
+  "preview": "docx/previews/013-act-of-work.jpg",
+  "group": "contracts",
+  "kind": "Акт выполненных работ",
+  "style": "ГОСТ Р 7.0.97: Times New Roman 12–14, поля 20/10/20/30, абзац 1,25 см",
+  "take": "Акт оказанных услуг: стороны, основание, таблица услуг с суммами и НДС, итог прописью, «претензий не имеет», подписи сторон с М. П.",
+  "lang": "ru",
+  "pages": 1,
+  "words": 178,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   10,
+   20,
+   30
+  ],
+  "fonts": [
+   "Times New Roman"
+  ],
+  "body_pt": 12.0,
+  "headings": 0,
+  "tables": 3,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 14,
+  "slug": "service-agreement",
+  "file": "docx/files/014-service-agreement.docx",
+  "preview": "docx/previews/014-service-agreement.jpg",
+  "group": "contracts",
+  "kind": "Договор оказания услуг",
+  "style": "ГОСТ Р 7.0.97: Times New Roman 12–14, поля 20/10/20/30, абзац 1,25 см",
+  "take": "Каркас договора: преамбула, 9 разделов (предмет, сроки, цена и оплата, права и обязанности, приёмка, ответственность, конфиденциальность, споры, срок действия), реквизиты сторон в две колонки",
+  "lang": "ru",
+  "pages": 2,
+  "words": 390,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   10,
+   20,
+   30
+  ],
+  "fonts": [
+   "Times New Roman"
+  ],
+  "body_pt": 12.0,
+  "headings": 0,
+  "tables": 2,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 15,
+  "slug": "job-description",
+  "file": "docx/files/015-job-description.docx",
+  "preview": "docx/previews/015-job-description.jpg",
+  "group": "hr",
+  "kind": "Должностная инструкция",
+  "style": "ГОСТ Р 7.0.97: Times New Roman 12–14, поля 20/10/20/30, абзац 1,25 см",
+  "take": "Должностная инструкция: гриф, общие положения, функции, обязанности, права, ответственность, взаимодействие, лист ознакомления",
+  "lang": "ru",
+  "pages": 1,
+  "words": 191,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   10,
+   20,
+   30
+  ],
+  "fonts": [
+   "Times New Roman"
+  ],
+  "body_pt": 12.0,
+  "headings": 6,
+  "tables": 2,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 16,
+  "slug": "press-release",
+  "file": "docx/files/016-press-release.docx",
+  "preview": "docx/previews/016-press-release.jpg",
+  "group": "pr",
+  "kind": "Пресс-релиз",
+  "style": "Деловой: Arial 11, синий акцент, KPI-строка, плашки",
+  "take": "Пресс-релиз: «Для немедленной публикации», город и дата, заголовок-новость, лид с ответами кто-что-где-когда, цитата, детали, справка о компании, контакты для СМИ",
+  "lang": "ru",
+  "pages": 1,
+  "words": 172,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 11.0,
+  "headings": 3,
+  "tables": 0,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 17,
+  "slug": "decision-memo",
+  "file": "docx/files/017-decision-memo.docx",
+  "preview": "docx/previews/017-decision-memo.jpg",
+  "group": "reports",
+  "kind": "Записка с предложением решения",
+  "style": "Консалтинг: Cambria в заголовках, Calibri, тёмно-синий",
+  "take": "Записка руководству по принципу пирамиды: рекомендация в первом абзаце, три аргумента, варианты таблицей, риски, что нужно решить и к какому сроку",
+  "lang": "ru",
+  "pages": 1,
+  "words": 178,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   22,
+   18,
+   22,
+   22
+  ],
+  "fonts": [
+   "Cambria",
+   "Calibri"
+  ],
+  "body_pt": 11.0,
+  "headings": 4,
+  "tables": 2,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 18,
+  "slug": "incident-report",
+  "file": "docx/files/018-incident-report.docx",
+  "preview": "docx/previews/018-incident-report.jpg",
+  "group": "projects",
+  "kind": "Отчёт об инциденте",
+  "style": "Технический: Arial 10,5, изумрудный акцент, блоки кода",
+  "take": "Разбор инцидента без поиска виноватых: сводка, влияние, хронология таблицей с временем, причина (5 почему), что сработало, корректирующие действия с владельцами",
+  "lang": "ru",
+  "pages": 1,
+  "words": 164,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 10.5,
+  "headings": 4,
+  "tables": 4,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 19,
+  "slug": "business-plan",
+  "file": "docx/files/019-business-plan.docx",
+  "preview": "docx/previews/019-business-plan.jpg",
+  "group": "reports",
+  "kind": "Бизнес-план",
+  "style": "Консалтинг: Cambria в заголовках, Calibri, тёмно-синий",
+  "take": "Бизнес-план кратко: резюме, продукт, рынок, маркетинг, операционный план, финансы (выручка, затраты, точка безубыточности), риски, потребность в финансировании",
+  "lang": "ru",
+  "pages": 4,
+  "words": 241,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   22,
+   18,
+   22,
+   22
+  ],
+  "fonts": [
+   "Cambria",
+   "Calibri"
+  ],
+  "body_pt": 11.0,
+  "headings": 5,
+  "tables": 4,
+  "images": 1,
+  "toc": true,
+  "page_numbers": true,
+  "captions": 2,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 20,
+  "slug": "user-guide",
+  "file": "docx/files/020-user-guide.docx",
+  "preview": "docx/previews/020-user-guide.jpg",
+  "group": "projects",
+  "kind": "Инструкция пользователя",
+  "style": "Технический: Arial 10,5, изумрудный акцент, блоки кода",
+  "take": "Инструкция: для кого, шаги с номерами и местами под скриншоты, плашки «Важно», частые вопросы таблицей, куда обращаться",
+  "lang": "ru",
+  "pages": 1,
+  "words": 159,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 10.5,
+  "headings": 5,
+  "tables": 6,
+  "images": 0,
+  "toc": false,
+  "page_numbers": true,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 21,
+  "slug": "cv-resume",
+  "file": "docx/files/021-cv-resume.docx",
+  "preview": "docx/previews/021-cv-resume.jpg",
+  "group": "hr",
+  "kind": "Резюме кандидата",
+  "style": "Деловой: Arial 11, синий акцент, KPI-строка, плашки",
+  "take": "Резюме на одну страницу: имя и роль, контакты, кратко о себе, опыт с результатами в цифрах, навыки, образование, языки",
+  "lang": "ru",
+  "pages": 1,
+  "words": 117,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   15,
+   20,
+   25
+  ],
+  "fonts": [
+   "Arial"
+  ],
+  "body_pt": 11.0,
+  "headings": 3,
+  "tables": 1,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ },
+ {
+  "n": 22,
+  "slug": "power-of-attorney",
+  "file": "docx/files/022-power-of-attorney.docx",
+  "preview": "docx/previews/022-power-of-attorney.jpg",
+  "group": "contracts",
+  "kind": "Доверенность",
+  "style": "ГОСТ Р 7.0.97: Times New Roman 12–14, поля 20/10/20/30, абзац 1,25 см",
+  "take": "Доверенность от организации: номер, место и дата, кто доверяет, кому (паспортные данные заглушками), полномочия списком, срок, образец подписи, подпись руководителя, М. П.",
+  "lang": "ru",
+  "pages": 1,
+  "words": 93,
+  "paper": "A4",
+  "orientation": "книжная",
+  "margins_mm": [
+   20,
+   10,
+   20,
+   30
+  ],
+  "fonts": [
+   "Times New Roman"
+  ],
+  "body_pt": 12.0,
+  "headings": 0,
+  "tables": 2,
+  "images": 0,
+  "toc": false,
+  "page_numbers": false,
+  "captions": 0,
+  "source": {
+   "author": "pptx-reference-library",
+   "url": "tools/refs/make_docx_refs.py",
+   "license": "own"
+  },
+  "added": "2026-12-16"
+ }
+]
