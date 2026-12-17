@@ -56,6 +56,7 @@
 | `animations/all-presets.pptx`, `animations/transition-variants.pptx` | витрины: все 197 эффектов по слайду на каждый и 146 вариантов переходов с кодом вызова. Открыть в PowerPoint и нажать F5 |
 | `animations/100-animations.pptx`, `animations/more-animations.pptx` | витрины первых эффектов и приёмов на живых слайдах |
 | `tools/refs/pptx_kit.py` | сборщик светлых презентаций: 12 стилей, 19 видов слайдов (обложка, цифры, карточки, процесс, график, кейс, тарифы, команда…) |
+| `tools/refs/pptx_exec.py` | `ExecDeck` для руководителей, совета директоров, консалтинга, юристов и банков. Стили consult-navy, advisory-green, board-graphite, law-classic, bank-burgundy, ir-blue, keynote-dark, risk-slate. Слайды: summary, scqa, kpis, waterfall, football, comps, harvey, options, nine_box, rag, next_steps, roadmap, issue_tree, driver_tree, heatmap, decisions, tombstones, bios, fees, briefing, disclaimer, appendix. Ещё трекер разделов (`sections=`), гриф, и у каждого слайда `source=`, `so_what=`, `sticker=`, `exhibit=` |
 | `tools/refs/make_light_decks.py` | исходники № 101–112: как собрана каждая светлая презентация |
 | `fonts/README.md` | 13 шрифтов и чем заменять шрифты из референсов |
 

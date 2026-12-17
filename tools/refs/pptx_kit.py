@@ -69,16 +69,37 @@ STYLES = {
                          head="Inter SemiBold", body="Inter", motif="swiss", transition="fade", radius=0.0),
     "teal-people":  dict(bg="FFFFFF", card="EFF8F8", ink="13282B", muted="5E7275", line="D3E6E6", accent="0F9D9A",
                          head="Onest SemiBold", body="Onest", motif="blob", transition="fade", radius=0.22),
+    # Для руководителей и советов директоров: строгие, с местом под источник и выводом в заголовке (pptx_exec.ExecDeck).
+    "consult-navy": dict(bg="FFFFFF", card="F2F4F8", ink="0B1F3A", muted="5A6478", line="D5DBE5", accent="1858C4",
+                         head="Source Sans 3 SemiBold", body="Source Sans 3", motif="titlebar", transition="fade", radius=0.0),
+    "advisory-green": dict(bg="FFFFFF", card="F1F6F3", ink="12241B", muted="5A6A61", line="D5E0D9", accent="0E7A4E",
+                           head="IBM Plex Sans SemiBold", body="IBM Plex Sans", mono="IBM Plex Mono", motif="topline", transition="fade", radius=0.0),
+    "board-graphite": dict(bg="F5F4F1", card="FFFFFF", ink="1E2125", muted="676B72", line="D9D7D1", accent="2E5B88",
+                           head="Source Serif 4 SemiBold", body="Source Sans 3", motif="corner", transition="fade", radius=0.0),
+    "law-classic":  dict(bg="FBFAF7", card="F3F0EA", ink="1A1A1A", muted="5F5B55", line="DCD6CC", accent="7A1F2B",
+                         head="Lora", body="Source Sans 3", motif="doublerule", transition="fade", radius=0.0, head_bold=True),
+    "bank-burgundy": dict(bg="FFFFFF", card="F6F3F4", ink="1C1A1F", muted="66606A", line="DDD6DA", accent="8A1538",
+                          head="Source Serif 4 SemiBold", body="Inter", motif="band", transition="fade", radius=0.0),
+    "ir-blue":      dict(bg="FFFFFF", card="F0F5F8", ink="0E1B2A", muted="56657A", line="D3DEE7", accent="00689E",
+                         head="Inter SemiBold", body="Inter", mono="IBM Plex Mono", motif="ticker", transition="fade", radius=0.04),
+    "keynote-dark": dict(bg="0C0E13", card="171A21", ink="F3F4F7", muted="9BA3B0", line="2A2F39", accent="FF7A3D",
+                         head="Onest ExtraBold", body="Onest", motif="rule", transition="fade", radius=0.08, accent_ink="0C0E13",
+                         good="3FD08A", warn="F2B53A", bad="FF5C5C"),
+    "risk-slate":   dict(bg="F6F7F9", card="FFFFFF", ink="111827", muted="5B677A", line="D7DDE6", accent="C2410C",
+                         head="IBM Plex Sans SemiBold", body="IBM Plex Sans", mono="IBM Plex Mono", motif="ticker", transition="fade", radius=0.04),
 }
+EXEC_STYLE_NAMES = ("consult-navy", "advisory-green", "board-graphite", "law-classic", "bank-burgundy", "ir-blue", "keynote-dark", "risk-slate")
 
 
 class Deck:
-    def __init__(self, style, company="Название компании", footer=True):
+    def __init__(self, style, company="Название компании", footer=True, label=""):
         self.S = dict(style)
+        self.label = label                       # подпись мотива ticker: «Совет директоров · 18.12.2026»
         self.S.setdefault("accent_ink", "FFFFFF")
         self.S.setdefault("mono", self.S["body"])
         self.S.setdefault("head_scale", 1.0)
         self.S.setdefault("head_bold", False)
+        for k, v in (("good", "1E8E5A"), ("warn", "D99A00"), ("bad", "C8362D")): self.S.setdefault(k, v)
         self.S["tint"] = mix(self.S["accent"], self.S["bg"], 0.86)
         self.company, self.footer = company, footer
         self.prs = Presentation()
@@ -271,6 +292,24 @@ class Deck:
         elif m == "blob":
             o = s.shapes.add_shape(MSO_SHAPE.OVAL, Inches(W - 2.2), Inches(H - 1.6), Inches(3.4), Inches(3.4))
             o.fill.solid(); o.fill.fore_color.rgb = rgb(S["tint"]); o.line.fill.background(); o.name = "Мотив: пятно"
+        elif m == "titlebar":                                    # планка слева от заголовка
+            self.box(s, M - 0.3, 0.6, 0.09, 0.62, fill=S["accent"], radius=0, name="Мотив: планка")
+        elif m == "topline":                                     # волосяная линия под заголовком, начало в акценте
+            self.line(s, M, 1.62, W - M, 1.62, S["line"], 0.75, name="Мотив: линия")
+            self.box(s, M, 1.598, 1.1, 0.045, fill=S["accent"], radius=0, name="Мотив: начало линии")
+        elif m == "corner":                                      # квадрат в углу и линия под заголовком
+            self.box(s, 0, 0, 0.36, 0.36, fill=S["accent"], radius=0, name="Мотив: угол")
+            self.line(s, M, 1.62, W - M, 1.62, S["line"], 0.75, name="Мотив: линия")
+        elif m == "doublerule":                                  # двойная линия, как в юридических документах
+            self.line(s, M, 1.6, W - M, 1.6, S["ink"], 1.0, name="Мотив: линия")
+            self.line(s, M, 1.66, W - M, 1.66, S["ink"], 0.5, name="Мотив: линия")
+        elif m == "band":                                        # лента по верхнему краю
+            self.box(s, 0, 0, W, 0.16, fill=S["accent"], radius=0, name="Мотив: лента")
+            self.line(s, M, 1.62, W - M, 1.62, S["line"], 0.75, name="Мотив: линия")
+        elif m == "ticker":                                      # моноширинная метка над заголовком
+            lab = self.label or self.company
+            self.text(s, M, 0.2, 7.0, 0.3, lab.upper(), 10, S["accent"], font=S["mono"], bold=True, name="Мотив: метка")
+            self.line(s, M, 1.62, W - M, 1.62, S["line"], 0.75, name="Мотив: линия")
         if self.footer:
             x0 = M + self._shift()
             self.text(s, x0, 6.98, 6, 0.3, self.company, 10, ink)
