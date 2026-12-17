@@ -117,3 +117,10 @@
 | 110 | tender-bid-orange-rail | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
 | 111 | annual-report-swiss-red | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
 | 112 | hr-brand-teal | pptx-reference-library | own | [ссылка](tools/refs/make_light_decks.py) |  |
+
+## Другие источники
+
+| Что | Откуда | Лицензия |
+|---|---|---|
+| Определения пресетов анимации PowerPoint в `animations/library.json` (эффекты появления, выделения, исчезновения, пути и их варианты) | LibreOffice, [`sd/xml/effects.xml`](https://github.com/LibreOffice/core/blob/5c3c8f767b3732033b51a3f6bf620b36e2c42cb3/sd/xml/effects.xml); перенос и нормализация XML: `tools/refs/import_lo_presets.py`. Эти части файла распространяются на условиях MPL-2.0, текст лицензии: [mozilla.org/MPL/2.0](https://mozilla.org/MPL/2.0/) | MPL-2.0 |
+| Шрифты в `fonts/` | текст лицензии в папке каждого шрифта, список в `fonts/README.md` | SIL OFL 1.1 |

@@ -9,7 +9,9 @@ python-pptx сам анимации не умеет. Этот модуль вс�
     t.add(title, "fade_in", "after")                # сразу после перехода
     t.add(card, "float_in", "with", delay=0.2)      # вместе с предыдущим, +0,2 с
     t.add(total, "zoom_in", "click")                # по клику
+    t.add(card, "fly_in", variant="from-left")      # направление: поле variants в library.json
     t.save()
+    motion.transition(slide, "push", variant="left")
 
 Timeline на слайд один: save() заменяет прежний <p:timing>.
 """
@@ -48,13 +50,23 @@ def _place(slide, node, tag):
     etree.cleanup_namespaces(node)
 
 
-def transition(slide, key, dur=None, xml=None, advance_after=None):
-    """Переход НА этот слайд. dur в секундах; xml: свой вариант из поля options; advance_after: автосмена, с."""
+def variant_xml(key, variant):
+    """XML эффекта или перехода в нужном направлении: variant из поля variants библиотеки."""
+    e = LIB[key]
+    if variant is None: return e["xml"]
+    if variant not in e.get("variants", {}):
+        raise KeyError(f"{key}: нет варианта {variant!r}; есть: {', '.join(e.get('variants', {})) or 'только основной'}")
+    return e["variants"][variant]
+
+
+def transition(slide, key, dur=None, xml=None, advance_after=None, variant=None):
+    """Переход НА этот слайд. dur в секундах; variant: направление из поля variants (push: left right up down…);
+    xml: свой вариант целиком; advance_after: автосмена, с."""
     e = LIB[key]
     ms = int(dur * 1000) if dur else e["dur_ms"]
     spd = "fast" if ms <= 500 else "med" if ms <= 1000 else "slow"
     adv = f' advTm="{int(advance_after * 1000)}"' if advance_after is not None else ""
-    body, req = xml or e["xml"], e["requires"]
+    body, req = xml or variant_xml(key, variant), e["requires"]
     old = body if body.startswith("<p:") else "<p:fade/>"          # то, что увидит старый PowerPoint
     node = _parse(f'<mc:AlternateContent><mc:Choice Requires="{req}">'
                   f'<p:transition spd="{spd}" p14:dur="{ms}"{adv}>{body}</p:transition></mc:Choice>'
@@ -68,14 +80,15 @@ class Timeline:
 
     def add(self, shape, key=None, trigger="after", delay=0.0, dur=None, repeat=None, reverse=False,
             color=None, scale=None, path=None, subtype=None, letters=None, words=None,
-            paragraph=None, chart=None, xml=None):
+            paragraph=None, chart=None, xml=None, variant=None):
         """Эффект key для фигуры.
         trigger: click | with | after.  delay, dur: секунды.  repeat: число или "indefinite".
-        color: HEX для fill_color / color_pulse.  scale: 1.2 = 120 % для grow_shrink.
-        path: строка пути для path_*.  subtype: направление, вместе с xml из подходящего эффекта.
-        letters / words: шаг в секундах между буквами / словами.  paragraph: номер абзаца.
-        chart: ("gridLegend",) | ("category", n) | ("series", n)."""
-        node = _parse(xml or LIB[key]["xml"])
+        variant: направление из поля variants (fly_in: from-left…, wipe_in: from-bottom…, split_in: vertical-in…).
+        color: HEX для эффектов цвета (fill_color, font_color, object_color, brush_color…).  scale: 1.2 = 120 % для grow_shrink.
+        path: строка пути для path_*.  letters / words: шаг в секундах между буквами / словами.
+        paragraph: номер абзаца.  chart: ("gridLegend",) | ("category", n) | ("series", n).
+        xml: свой XML эффекта целиком (subtype оставлен для совместимости и ничего не делает)."""
+        node = _parse(xml or variant_xml(key, variant))
         ctn = node.find(_q("cTn"))
         ctn.set("nodeType", {"click": "clickEffect", "with": "withEffect", "after": "afterEffect"}[trigger])
         ctn.find(_q("stCondLst"))[0].set("delay", str(int(delay * 1000)))
@@ -86,9 +99,9 @@ class Timeline:
         if reverse:
             ctn.set("autoRev", "1")
         if color:
-            for to in ctn.iter(_q("to")):
-                if len(to) and etree.QName(to[0]).localname in ("srgbClr", "schemeClr"):
-                    to[0].getparent().replace(to[0], _parse(f'<a:srgbClr val="{color}"/>'))
+            for holder in [*ctn.iter(_q("to")), *ctn.iter(_q("tav"))]:
+                for c in list(holder.iter(f"{{{A}}}srgbClr", f"{{{A}}}schemeClr")):
+                    c.getparent().replace(c, _parse(f'<a:srgbClr val="{color}"/>'))
         if scale:
             for by in ctn.iter(_q("by")):
                 if by.get("x"):
@@ -115,13 +128,16 @@ class Timeline:
 
     @staticmethod
     def _scale(ctn, ms):
-        kids = [c for c in ctn.iter(_q("cTn")) if c is not ctn and (c.get("dur") or "").isdigit() and int(c.get("dur")) > 1]
-        total = max([int(c.get("dur")) + sum(int(x.get("delay") or 0) for x in c.iterfind(f"{_q('stCondLst')}/{_q('cond')}")) for c in kids] or [0])
+        """Растягивает эффект до ms: длительности и задержки всех частей, в том числе скрытие в конце выхода."""
+        kids = [c for c in ctn.iter(_q("cTn")) if c is not ctn]
+        timed = [c for c in kids if (c.get("dur") or "").isdigit() and int(c.get("dur")) > 1]
+        delay = lambda c: sum(int(x.get("delay") or 0) for x in c.iterfind(f"{_q('stCondLst')}/{_q('cond')}") if (x.get("delay") or "0").isdigit())
+        total = max([int(c.get("dur")) + delay(c) for c in timed] or [0])
+        if not total: return
         for c in kids:
-            if total:
-                c.set("dur", str(max(1, round(int(c.get("dur")) * ms / total))))
-                for x in c.iterfind(f"{_q('stCondLst')}/{_q('cond')}"):
-                    x.set("delay", str(round(int(x.get("delay") or 0) * ms / total)))
+            if c in timed: c.set("dur", str(max(1, round(int(c.get("dur")) * ms / total))))
+            for x in c.iterfind(f"{_q('stCondLst')}/{_q('cond')}"):
+                if (x.get("delay") or "0").isdigit(): x.set("delay", str(round(int(x.get("delay") or 0) * ms / total)))
 
     @staticmethod
     def _length(ctn, shape, step):
@@ -218,11 +234,10 @@ def by_paragraph(slide, box, effect="wipe_in", dur=0.4, trigger="click"):
 
 def chart_by_category(slide, frame, dur=0.35, trigger="after"):
     """Сначала оси и сетка, затем столбцы по категориям снизу вверх."""
-    up = LIB["wipe_in"]["xml"].replace('presetSubtype="8"', 'presetSubtype="4"').replace("wipe(left)", "wipe(down)")
     t = Timeline(slide)
     t.add(frame, "fade_in", trigger, dur=0.4, chart=("gridLegend",))
     for i in range(len(list(frame.chart.plots[0].categories))):
-        t.add(frame, None, "after", dur=dur, chart=("category", i), xml=up)
+        t.add(frame, "wipe_in", "after", dur=dur, chart=("category", i), variant="from-bottom")
     t.save(); return t
 
 
@@ -288,8 +303,7 @@ def chart_by_series(slide, frame, trigger="after"):
     t._chart_mode = "series"
     t.add(frame, "fade_in", trigger, dur=0.4, chart=("gridLegend",))
     for i in range(len(list(frame.chart.plots[0].series))):
-        t.add(frame, "wipe_in", "click" if i else "after", dur=0.5, chart=("series", i),
-              xml=_xml("wipe_in", **{'presetSubtype="8"': 'presetSubtype="4"', "wipe(left)": "wipe(down)"}))
+        t.add(frame, "wipe_in", "click" if i else "after", dur=0.5, chart=("series", i), variant="from-bottom")
     t.save(); return t
 
 
@@ -315,9 +329,8 @@ def agenda_focus(slide, items, current, color=None, trigger="after"):
 
 
 def pins_drop(slide, pins, step=0.15, trigger="after"):
-    down = _xml("fly_in", **{'presetSubtype="4"': 'presetSubtype="1"', "1+#ppt_h/2": "0-#ppt_h/2"})
     t = Timeline(slide)
-    for i, p in enumerate(pins): t.add(p, None, trigger if i == 0 else "with", delay=i * step, dur=0.45, xml=down)
+    for i, p in enumerate(pins): t.add(p, "fly_in", trigger if i == 0 else "with", delay=i * step, dur=0.45, variant="from-top")
     t.save(); return t
 
 
@@ -338,3 +351,49 @@ def swap(slide, old, new, trigger="click"):
 
 def loop_pulse(slide, shape):
     t = Timeline(slide); t.add(shape, "pulse", "after", repeat="indefinite"); t.save(); return t
+
+
+# ---------- приёмы для управленческих презентаций ----------
+def dim_previous(slide, items, effect="fade_in", dur=0.4):
+    """По клику новый пункт; предыдущий светлеет. Так ведут разговор консультанты: в фокусе всегда один тезис."""
+    t = Timeline(slide)
+    for i, s in enumerate(items):
+        t.add(s, effect, "click", dur=dur)
+        if i: t.add(items[i - 1], "lighten", "with", dur=dur)
+    t.save(); return t
+
+
+def waterfall(slide, bars, negative=(), step=0.12, dur=0.35, trigger="after"):
+    """Мост «было → стало»: столбики слева направо; рост вытягивается снизу, снижение сверху (negative: номера с нуля)."""
+    t = Timeline(slide)
+    for i, b in enumerate(bars):
+        t.add(b, "wipe_in", trigger if i == 0 else "after", dur=dur, variant="from-top" if i in negative else "from-bottom")
+    t.save(); return t
+
+
+def draw_line(slide, line, direction="from-left", dur=0.5, trigger="click"):
+    """Линия, подчёркивание или зачёркивание прорисовывается: «вот этот срок», «эта статья расходов уходит»."""
+    t = Timeline(slide); t.add(line, "wipe_in", trigger, dur=dur, variant=direction); t.save(); return t
+
+
+def stack_build(slide, layers, step=0.15, dur=0.45, trigger="after"):
+    """Слои архитектуры или пирамиды ложатся снизу вверх: layers в порядке снизу вверх."""
+    t = Timeline(slide)
+    for i, s in enumerate(layers): t.add(s, "float_in", trigger if i == 0 else "with", delay=i * step, dur=dur)
+    t.save(); return t
+
+
+def before_after(slide, before, after, trigger="click"):
+    """«Было» темнеет, «стало» въезжает справа: слайд «что изменилось»."""
+    t = Timeline(slide)
+    t.add(before, "darken", trigger, dur=0.4)
+    t.add(after, "peek_in", "with", delay=0.15, dur=0.5, variant="from-right")
+    t.save(); return t
+
+
+def matrix_reveal(slide, axes, quadrants, trigger="click"):
+    """Сначала оси матрицы 2×2, затем квадранты по клику в порядке рассказа."""
+    t = Timeline(slide)
+    for i, a in enumerate(axes): t.add(a, "wipe_in", "after" if i == 0 else "with", dur=0.4, variant="from-left" if i == 0 else "from-bottom")
+    for q in quadrants: t.add(q, "fade_in", trigger, dur=0.4)
+    t.save(); return t

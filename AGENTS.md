@@ -39,7 +39,7 @@
 
 # Презентации PowerPoint
 
-Здесь 112 .pptx (из них 12 светлых для внешних показов, № 101–112), указатель слайдов по типам, 142 анимации с готовым XML и шрифты с кириллицей. По этой базе ты делаешь новую презентацию: берёшь приёмы, сетку и характер, а содержание и облик собираешь под задачу.
+Здесь 112 .pptx (из них 12 светлых для внешних показов, № 101–112), указатель слайдов по типам, библиотека движения (197 эффектов, то есть все пресеты PowerPoint, 50 переходов и 30 готовых приёмов) и шрифты с кириллицей. По этой базе ты делаешь новую презентацию: берёшь приёмы, сетку и характер, а содержание и облик собираешь под задачу.
 
 ## Где что лежит
 
@@ -52,8 +52,9 @@
 | `previews/NNN-имя.jpg` | до 12 слайдов презентации одной картинкой |
 | `previews/types/*.jpg` | все примеры одного типа слайдов одной картинкой |
 | `decks/NNN-имя.pptx` | сам файл |
-| `animations/library.json`, `animations/pptx_motion.py` | 142 анимации и приёма: когда уместны, длительность, XML, вставка одной строкой |
-| `animations/100-animations.pptx`, `animations/more-animations.pptx` | витрины всех эффектов: открыть в PowerPoint и нажать F5 |
+| `animations/library.json`, `animations/pptx_motion.py` | 277 записей: эффекты, переходы и приёмы, у 75 из них ещё 253 варианта направления. Когда уместны, длительность, XML, вставка одной строкой |
+| `animations/all-presets.pptx`, `animations/transition-variants.pptx` | витрины: все 197 эффектов по слайду на каждый и 146 вариантов переходов с кодом вызова. Открыть в PowerPoint и нажать F5 |
+| `animations/100-animations.pptx`, `animations/more-animations.pptx` | витрины первых эффектов и приёмов на живых слайдах |
 | `tools/refs/pptx_kit.py` | сборщик светлых презентаций: 12 стилей, 19 видов слайдов (обложка, цифры, карточки, процесс, график, кейс, тарифы, команда…) |
 | `tools/refs/make_light_decks.py` | исходники № 101–112: как собрана каждая светлая презентация |
 | `fonts/README.md` | 13 шрифтов и чем заменять шрифты из референсов |
@@ -128,10 +129,14 @@ t = motion.Timeline(slide)                            # один Timeline на �
 t.add(title, "fade_in", "after")                      # сам, сразу после перехода
 t.add(card, "float_in", "with", delay=0.2, dur=0.5)   # вместе с предыдущим
 t.add(total, "zoom_in", "click")                      # по клику
+t.add(arrow, "fly_in", "click", variant="from-left")  # вариант направления
 t.save()
+motion.transition(slide, "push", variant="left")       # у переходов тоже
 ```
 
-Готовые приёмы вместо Timeline: `motion.cascade(slide, cards)`, `by_paragraph(slide, box)`, `by_words`, `typewriter`, `chart_by_category(slide, chart_frame)`, `chart_by_series`, `ken_burns(slide, picture)`, `stagger_grid`, `build_diagram`, `checklist`, `number_pop`, `agenda_focus`, `highlight_row`, `spotlight`, `swap`. Полный список с описанием: `animations/library.json`, раздел recipes. Если презентация собрана через pptxgenjs, сохрани её, открой в python-pptx и добавь движение последним шагом.
+Варианты эффекта перечислены в его поле `options` в `library.json`. Неверное имя варианта даёт ошибку со списком допустимых.
+
+Готовые приёмы вместо Timeline: `motion.cascade(slide, cards)`, `by_paragraph(slide, box)`, `by_words`, `typewriter`, `chart_by_category(slide, chart_frame)`, `chart_by_series`, `ken_burns(slide, picture)`, `stagger_grid`, `build_diagram`, `checklist`, `number_pop`, `agenda_focus`, `highlight_row`, `spotlight`, `swap`, `dim_previous` (прошлый пункт бледнеет), `waterfall(slide, bars, negative=…)` (мост: плюсы растут снизу, минусы сверху), `draw_line`, `stack_build` (слои снизу вверх), `before_after`, `matrix_reveal` (оси, затем квадранты). Полный список с описанием: `animations/library.json`, раздел recipes. Если презентация собрана через pptxgenjs, сохрани её, открой в python-pptx и добавь движение последним шагом.
 
 - Ключи и описания эффектов: `animations/library.json`. Поле `business`: 3 подходит для деловых показов, 2 годится как акцент один-два раза, 1 только для неформальных.
 - На всю презентацию один спокойный переход (`fade` или `push`), `morph` там, где объект живёт на соседних слайдах, и один эффектный на старте или в финале.
@@ -159,5 +164,5 @@ python tools/library.py check
 - Бери файлы с понятной открытой лицензией или собственные (`--license own`). Без лицензии или «только для личного использования» не добавляй.
 - `style`: цвета и характер, до 10 слов. `take`: какие слайды и приёмы брать, конкретно.
 - После `add` посмотри превью и занеси 3–8 лучших слайдов в указатель командой `mark`.
-- Новая анимация: запись в `animations/library.json` по образцу соседних; XML бери из файла, сохранённого PowerPoint.
+- Новая анимация: запись в `animations/library.json` по образцу соседних; XML бери из файла, сохранённого PowerPoint. Пресеты, которые знает LibreOffice, `tools/refs/import_lo_presets.py build` и `merge` переносят сами; витрину пересобирает `tools/refs/make_preset_showcase.py`.
 - Перед коммитом прогони `check`. Файлы больше 50 МБ не клади. Номера не переиспользуй: на них ссылаются таблицы.
